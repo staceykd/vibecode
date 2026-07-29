@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>智能刷题系统</title>
+<link rel="stylesheet" href="css/styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body>
+<div id="app">
+  <!-- 侧边栏 -->
+  <aside class="sidebar">
+    <div class="logo">
+      <span class="logo-icon">📚</span>
+      <span class="logo-text">智能刷题</span>
+    </div>
+    <nav class="nav">
+      <a href="#" class="nav-item active" data-page="dashboard">
+        <span class="nav-icon">🏠</span>首页
+      </a>
+      <a href="#" class="nav-item" data-page="category">
+        <span class="nav-icon">📂</span>分类管理
+      </a>
+      <a href="#" class="nav-item" data-page="questions">
+        <span class="nav-icon">❓</span>题库管理
+      </a>
+      <a href="#" class="nav-item" data-page="exam">
+        <span class="nav-icon">📝</span>组卷中心
+      </a>
+      <a href="#" class="nav-item" data-page="import">
+        <span class="nav-icon">📥</span>文档导入
+      </a>
+      <a href="#" class="nav-item" data-page="records">
+        <span class="nav-icon">📊</span>答题记录
+      </a>
+      <a href="#" class="nav-item" data-page="online">
+        <span class="nav-icon">🌐</span>在线题库
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <button id="exportBtn" class="btn btn-sm btn-ghost">导出数据</button>
+      <button id="importDataBtn" class="btn btn-sm btn-ghost">导入数据</button>
+    </div>
+  </aside>
+
+  <!-- 主内容区 -->
+  <main class="main">
+    <!-- 顶部栏 -->
+    <header class="topbar">
+      <h1 id="pageTitle">首页</h1>
+      <div class="topbar-actions">
+        <span id="currentTime" class="time-display"></span>
+      </div>
+    </header>
+
+    <!-- 首页 -->
+    <section id="page-dashboard" class="page active">
+      <div class="stats-grid">
+        <div class="stat-card stat-blue">
+          <div class="stat-icon">📚</div>
+          <div class="stat-info">
+            <div class="stat-value" id="statQuestions">0</div>
+            <div class="stat-label">题目总数</div>
+          </div>
+        </div>
+        <div class="stat-card stat-green">
+          <div class="stat-icon">📝</div>
+          <div class="stat-info">
+            <div class="stat-value" id="statExams">0</div>
+            <div class="stat-label">试卷总数</div>
+          </div>
+        </div>
+        <div class="stat-card stat-orange">
+          <div class="stat-icon">✅</div>
+          <div class="stat-info">
+            <div class="stat-value" id="statRecords">0</div>
+            <div class="stat-label">答题次数</div>
+          </div>
+        </div>
+        <div class="stat-card stat-purple">
+          <div class="stat-icon">🏆</div>
+          <div class="stat-info">
+            <div class="stat-value" id="statAccuracy">0%</div>
+            <div class="stat-label">正确率</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-row">
+        <div class="card">
+          <div class="card-header">
+            <h3>最近答题记录</h3>
+          </div>
+          <div class="card-body">
+            <table class="table" id="recentRecords">
+              <thead>
+                <tr>
+                  <th>试卷名称</th>
+                  <th>得分</th>
+                  <th>用时</th>
+                  <th>日期</th>
+                </tr>
+              </thead>
+              <tbody id="recentRecordsBody">
+                <tr><td colspan="4" class="empty">暂无记录</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <h3>分类统计</h3>
+          </div>
+          <div class="card-body">
+            <div id="categoryStats" class="category-stats">
+              <p class="empty-text">暂无分类数据</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>快捷操作</h3>
+        </div>
+        <div class="card-body action-grid">
+          <button class="action-btn" data-action="quickExam">
+            <span class="action-icon">🎯</span>
+            <span class="action-text">随机出卷</span>
+          </button>
+          <button class="action-btn" data-action="goImport">
+            <span class="action-icon">📥</span>
+            <span class="action-text">导入题目</span>
+          </button>
+          <button class="action-btn" data-action="goQuestions">
+            <span class="action-icon">✏️</span>
+            <span class="action-text">编辑题库</span>
+          </button>
+          <button class="action-btn" data-action="goOnline">
+            <span class="action-icon">🌐</span>
+            <span class="action-text">在线题库</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 分类管理 -->
+    <section id="page-category" class="page">
+      <div class="toolbar">
+        <button class="btn btn-primary" id="addCategoryBtn">+ 新建分类</button>
+        <input type="text" id="categorySearch" class="search-input" placeholder="搜索分类...">
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <ul id="categoryList" class="category-tree"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 题库管理 -->
+    <section id="page-questions" class="page">
+      <div class="toolbar">
+        <button class="btn btn-primary" id="addQuestionBtn">+ 新建题目</button>
+        <select id="filterCategory" class="select">
+          <option value="">全部分类</option>
+        </select>
+        <select id="filterType" class="select">
+          <option value="">全部题型</option>
+          <option value="single">单选题</option>
+          <option value="multiple">多选题</option>
+          <option value="boolean">判断题</option>
+          <option value="fill">填空题</option>
+          <option value="essay">简答题</option>
+        </select>
+        <input type="text" id="questionSearch" class="search-input" placeholder="搜索题目内容...">
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <table class="table" id="questionsTable">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>题目</th>
+                <th>题型</th>
+                <th>分类</th>
+                <th>难度</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="questionsBody"></tbody>
+          </table>
+          <div class="pagination" id="questionsPagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 组卷中心 -->
+    <section id="page-exam" class="page">
+      <div class="toolbar">
+        <button class="btn btn-primary" id="createExamBtn">+ 新建试卷</button>
+        <button class="btn btn-secondary" id="randomExamBtn">🎲 随机出卷</button>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <div id="examList" class="exam-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 文档导入 -->
+    <section id="page-import" class="page">
+      <div class="card">
+        <div class="card-header">
+          <h3>从文档导入题目</h3>
+          <span class="badge badge-info">支持 Word/Excel/CSV/TXT/Markdown</span>
+        </div>
+        <div class="card-body">
+          <div class="import-options">
+            <label class="upload-area" id="uploadArea">
+              <input type="file" id="fileInput" accept=".doc,.docx,.xls,.xlsx,.csv,.txt,.md" multiple hidden>
+              <div class="upload-content">
+                <div class="upload-icon">📁</div>
+                <p><strong>点击选择文件</strong> 或拖拽文件到此处</p>
+                <p class="hint">支持 .docx, .xlsx, .csv, .txt, .md 格式</p>
+              </div>
+            </label>
+          </div>
+
+          <div class="import-help">
+            <h4>📖 文档格式要求</h4>
+            <div class="format-examples">
+              <div class="format-example">
+                <strong>Word/TXT/Markdown 格式：</strong>
+                <pre>1. 题目内容
+A. 选项A
+B. 选项B
+C. 选项C
+D. 选项D
+答案：B
+解析：答案解析（可选）</pre>
+              </div>
+              <div class="format-example">
+                <strong>Excel/CSV 格式：</strong>
+                <pre>题目内容 | 题型 | 选项A | 选项B | 选项C | 选项D | 答案 | 解析
+题目内容 | single | 选项A | 选项B | 选项C | 选项D | B | 解析</pre>
+              </div>
+            </div>
+          </div>
+
+          <div class="import-result" id="importResult"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>从文本粘贴导入</h3>
+        </div>
+        <div class="card-body">
+          <textarea id="pasteInput" class="textarea" rows="8" placeholder="粘贴题目文本...&#10;格式示例：&#10;1. 以下哪项是正确的？&#10;A. 选项A&#10;B. 选项B&#10;C. 选项C&#10;D. 选项D&#10;答案：B"></textarea>
+          <div class="toolbar" style="margin-top: 12px;">
+            <select id="pasteCategory" class="select">
+              <option value="">选择分类</option>
+            </select>
+            <button class="btn btn-primary" id="pasteImportBtn">解析并导入</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 答题记录 -->
+    <section id="page-records" class="page">
+      <div class="card">
+        <div class="card-body">
+          <table class="table" id="recordsTable">
+            <thead>
+              <tr>
+                <th>试卷</th>
+                <th>总题数</th>
+                <th>得分</th>
+                <th>正确率</th>
+                <th>用时</th>
+                <th>日期</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="recordsBody">
+              <tr><td colspan="7" class="empty">暂无答题记录</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 在线题库 -->
+    <section id="page-online" class="page">
+      <div class="card">
+        <div class="card-header">
+          <h3>在线题库</h3>
+          <span class="badge badge-info">从网络导入题库 JSON</span>
+        </div>
+        <div class="card-body">
+          <div class="online-import">
+            <div class="form-group">
+              <label>题库 URL</label>
+              <input type="url" id="onlineUrl" class="input" placeholder="https://example.com/questions.json">
+              <p class="hint">输入远程 JSON 文件地址，格式需符合题库规范</p>
+            </div>
+            <button class="btn btn-primary" id="fetchOnlineBtn">📥 从 URL 导入</button>
+          </div>
+
+          <div class="divider"><span>或</span></div>
+
+          <div class="online-import">
+            <div class="form-group">
+              <label>粘贴 JSON</label>
+              <textarea id="onlineJson" class="textarea" rows="6" placeholder='[&#10;  {&#10;    "content": "题目",&#10;    "type": "single",&#10;    "options": ["A", "B", "C", "D"],&#10;    "answer": "A",&#10;    "categoryName": "分类名"&#10;  }&#10;]'></textarea>
+            </div>
+            <button class="btn btn-primary" id="importJsonBtn">📥 解析 JSON 导入</button>
+          </div>
+
+          <div class="divider"><span>或</span></div>
+
+          <div class="online-import">
+            <div class="form-group">
+              <label>从本地 JSON 文件导入</label>
+              <input type="file" id="jsonFileInput" accept=".json" class="input" hidden>
+              <button class="btn btn-secondary" id="pickJsonFileBtn">📂 选择 JSON 文件</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>推荐公开题库</h3>
+        </div>
+        <div class="card-body">
+          <div class="recommended-list" id="recommendedList">
+            <p class="empty-text">暂无推荐题库</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- 新建/编辑题目模态框 -->
+<div id="questionModal" class="modal">
+  <div class="modal-content modal-lg">
+    <div class="modal-header">
+      <h3 id="modalTitle">新建题目</h3>
+      <button class="modal-close" data-close>&times;</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-group">
+        <label>题目类型</label>
+        <select id="qType" class="select">
+          <option value="single">单选题</option>
+          <option value="multiple">多选题</option>
+          <option value="boolean">判断题</option>
+          <option value="fill">填空题</option>
+          <option value="essay">简答题</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>所属分类</label>
+        <select id="qCategory" class="select"></select>
+      </div>
+      <div class="form-group">
+        <label>难度 (1-5)</label>
+        <select id="qDifficulty" class="select">
+          <option value="1">⭐ 简单</option>
+          <option value="2">⭐⭐ 较易</option>
+          <option value="3" selected>⭐⭐⭐ 中等</option>
+          <option value="4">⭐⭐⭐⭐ 较难</option>
+          <option value="5">⭐⭐⭐⭐⭐ 困难</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>题目内容</label>
+        <textarea id="qContent" class="textarea" rows="3" placeholder="请输入题目内容..."></textarea>
+      </div>
+      <div id="qOptionsArea" class="form-group">
+        <label>选项</label>
+        <div id="qOptionsList"></div>
+        <button class="btn btn-sm btn-ghost" id="addOptionBtn">+ 添加选项</button>
+      </div>
+      <div class="form-group">
+        <label>答案</label>
+        <input id="qAnswer" class="input" placeholder="单选题填字母如 B；多选如 A,B,C；判断填 对/错；填空填答案文本">
+      </div>
+      <div class="form-group">
+        <label>解析（可选）</label>
+        <textarea id="qAnalysis" class="textarea" rows="2" placeholder="答案解析..."></textarea>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" data-close>取消</button>
+      <button class="btn btn-primary" id="saveQuestionBtn">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- 新建分类模态框 -->
+<div id="categoryModal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h3>新建分类</h3>
+      <button class="modal-close" data-close>&times;</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-group">
+        <label>分类名称</label>
+        <input id="catName" class="input" placeholder="分类名称">
+      </div>
+      <div class="form-group">
+        <label>父级分类（可选）</label>
+        <select id="catParent" class="select">
+          <option value="">-- 无 --</option>
+        </select>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" data-close>取消</button>
+      <button class="btn btn-primary" id="saveCategoryBtn">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- 组卷模态框 -->
+<div id="examModal" class="modal">
+  <div class="modal-content modal-lg">
+    <div class="modal-header">
+      <h3 id="examModalTitle">新建试卷</h3>
+      <button class="modal-close" data-close>&times;</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-group">
+        <label>试卷名称</label>
+        <input id="examName" class="input" placeholder="例如：高等数学期末模拟卷">
+      </div>
+      <div class="form-group">
+        <label>所属分类</label>
+        <select id="examCategory" class="select">
+          <option value="">全部</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>考试时长（分钟）</label>
+        <input id="examTimeLimit" type="number" class="input" value="30" min="1">
+      </div>
+      <div class="form-group">
+        <label>选择题目</label>
+        <div class="question-picker">
+          <div class="picker-toolbar">
+            <input type="text" id="pickerSearch" class="search-input" placeholder="搜索题目...">
+            <button class="btn btn-sm btn-ghost" id="selectAllQuestions">全选</button>
+            <button class="btn btn-sm btn-ghost" id="clearAllQuestions">清空</button>
+          </div>
+          <div class="picker-list" id="pickerList"></div>
+          <div class="picker-summary">
+            已选 <span id="selectedCount">0</span> 题
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" data-close>取消</button>
+      <button class="btn btn-primary" id="saveExamBtn">保存试卷</button>
+    </div>
+  </div>
+</div>
+
+<!-- 随机出卷模态框 -->
+<div id="randomModal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h3>🎲 随机出卷</h3>
+      <button class="modal-close" data-close>&times;</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-group">
+        <label>从分类中选题</label>
+        <select id="randomCategory" class="select">
+          <option value="">全部分类</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>题目数量</label>
+        <input id="randomCount" type="number" class="input" value="10" min="1">
+      </div>
+      <div class="form-group">
+        <label>考试时长（分钟）</label>
+        <input id="randomTimeLimit" type="number" class="input" value="30" min="1">
+      </div>
+      <div class="form-group">
+        <label>
+          <input type="checkbox" id="randomMix" checked> 打乱题目顺序
+        </label>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" data-close>取消</button>
+      <button class="btn btn-primary" id="generateRandomBtn">生成试卷</button>
+    </div>
+  </div>
+</div>
+
+<!-- 考试界面模态框 -->
+<div id="quizModal" class="modal">
+  <div class="modal-content modal-full">
+    <div class="modal-header quiz-header">
+      <h3 id="quizTitle">考试进行中</h3>
+      <div class="quiz-timer">
+        ⏱️ <span id="quizTimer">00:00</span>
+        <button class="btn btn-sm btn-danger" id="submitQuizBtn">交卷</button>
+      </div>
+    </div>
+    <div class="modal-body quiz-body">
+      <div class="quiz-sidebar">
+        <div class="quiz-info">
+          <span id="quizProgress">0 / 0</span>
+        </div>
+        <div class="quiz-nav" id="quizNav"></div>
+        <button class="btn btn-primary btn-block" id="prevQuestionBtn">◀ 上一题</button>
+        <button class="btn btn-primary btn-block" id="nextQuestionBtn">下一题 ▶</button>
+      </div>
+      <div class="quiz-main">
+        <div id="quizQuestion" class="quiz-question"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 成绩查看模态框 -->
+<div id="resultModal" class="modal">
+  <div class="modal-content modal-lg">
+    <div class="modal-header">
+      <h3>📊 答题结果</h3>
+      <button class="modal-close" data-close>&times;</button>
+    </div>
+    <div class="modal-body">
+      <div class="result-summary">
+        <div class="result-circle" id="resultCircle">0%</div>
+        <div class="result-details">
+          <div class="result-row"><span>得分：</span><strong id="resultScore">0</strong> / <span id="resultTotal">0</span></div>
+          <div class="result-row"><span>正确：</span><strong id="resultCorrect">0</strong> 题</div>
+          <div class="result-row"><span>用时：</span><strong id="resultTime">0</strong></div>
+        </div>
+      </div>
+      <div class="result-questions" id="resultQuestions"></div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" data-close>关闭</button>
+      <button class="btn btn-primary" id="reviewWrongBtn">重做错题</button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast 提示 -->
+<div id="toast" class="toast"></div>
+
+<!-- 隐藏的文件导入 -->
+<input type="file" id="importDataFile" accept=".json" hidden>
+</body>
+<script src="js/db.js"></script>
+<script src="js/app.js"></script>
+</html>
