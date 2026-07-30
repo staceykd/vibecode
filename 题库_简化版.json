@@ -1,0 +1,7765 @@
+[
+  {
+    "content": "合格评定是涉及产品、过程、体系、人员或机构的规定要求（）。",
+    "type": "single",
+    "options": [
+      "进行证实的活动",
+      "进行检查和管理的活动",
+      "得到满足的证明",
+      "以上都是"
+    ],
+    "answer": "",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "声明是（）的证明。",
+    "type": "single",
+    "options": [
+      "第一方",
+      "第二方",
+      "第三方",
+      "组织自己"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定对象，指（）等。",
+    "type": "single",
+    "options": [
+      "产品、体系",
+      "过程",
+      "人员或机构",
+      "以上都有"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定的定义对实际使用该概念提供了足够的（），以确保合格评定得到有效、广泛的使用（）。",
+    "type": "single",
+    "options": [
+      "灵活性",
+      "规范性",
+      "可行性",
+      "以上都有"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认证也被称为（）。",
+    "type": "single",
+    "options": [
+      "证明",
+      "证实",
+      "注册",
+      "确认"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认可机构是对合格评定机构的（）与进行评价的机构。",
+    "type": "single",
+    "options": [
+      "能力",
+      "规模",
+      "管理",
+      "A+C"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "按照程序提供合格评定对象的样品的活动是（），",
+    "type": "single",
+    "options": [
+      "抽查",
+      "取样",
+      "检查",
+      "检测"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定结果通过书面形式向社会公示结果，以解决（）。",
+    "type": "single",
+    "options": [
+      "客户经营的需要",
+      "竞争的需要",
+      "社会信息不对称的问题",
+      "以上都有"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定的依据是（），是“明示的需求或期望”。",
+    "type": "single",
+    "options": [
+      "方针",
+      "目标",
+      "要求",
+      "按规定要求所形成的准则"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定对象的产品是（）。",
+    "type": "single",
+    "options": [
+      "过程的输出的一种形式",
+      "过程",
+      "结果",
+      "可见的物质"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "有关产品、过程、体系或人员的第三方证明是（）",
+    "type": "single",
+    "options": [
+      "认证",
+      "认可",
+      "检验",
+      "计量"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "下述情况是投诉的是（）。",
+    "type": "single",
+    "options": [
+      "某获证组织对认证机构缩小其认证范围向认证机构提出异议",
+      "该获证客户对认证机构的决定不满",
+      "某生产企业对实验室对其产品的检测结果提出异议",
+      "某合格评定机构对认可机构对其开展的投诉调查处理结果不满向认可机构提出异议"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "申诉是指（）请合格评定机构或认可机构就其对该对象所作出的决定进行了重新考虑的请求。",
+    "type": "single",
+    "options": [
+      "合格评定对象提供者",
+      "个人或组织",
+      "个人",
+      "组织"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "在合格评定文件中，管理体系的要求可以覆盖哪方面的需求，取决于（）．",
+    "type": "single",
+    "options": [
+      "机构或其活动的范围",
+      "所制定文件的范围",
+      "管理体系自身要求的范围",
+      "质量手册/环境手册的范围"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "投诉是指除申诉外，（）向合格评定机构或认可机构就其活动表达不满意并期望得到回复的行为，",
+    "type": "single",
+    "options": [
+      "合格评定对象提供者",
+      "个人或组织",
+      "个人",
+      "组织"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "在有要求时，对（）的描述应可为任何相关方获得。",
+    "type": "single",
+    "options": [
+      "投诉和申诉内容"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "在有要求时，承担合格评定活动任务的（）应向与其有合同关系的个人或组织提供机构所掌握的与本次合格评定活动有关的合格评定对象的任何信息。",
+    "type": "single",
+    "options": [
+      "认证机构",
+      "监管机构",
+      "政府机关",
+      "评定机构"
+    ],
+    "answer": "",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "与适用相同的规定要求、具体规则与程序的特定的合格评定对象有关的合格评定制度是（）。",
+    "type": "single",
+    "options": [
+      "合格评定",
+      "合格评定制度",
+      "合格评定方案",
+      "合格评定规范"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "ISO/IEC17000关于合格评定的定义和解释对实际使用该概念提供了足够的（），以确保合格评定得到有效、广泛的使用。",
+    "type": "single",
+    "options": [
+      "规范性",
+      "灵活性",
+      "可行性",
+      "以上都有"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "在国际贸易中，合格评定程序作为（）的措施，被许多国家和区域经济组织广泛运用。",
+    "type": "single",
+    "options": [
+      "认证行业通用",
+      "技术性贸易壁垒",
+      "国际互认",
+      "简单有效"
+    ],
+    "answer": "",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定程序是为进行（）而规定的途径和方法。",
+    "type": "single",
+    "options": [
+      "合格评定",
+      "认证",
+      "认可",
+      "审核"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "我国的合格评定活动是按照国家相关法规（《中华人民共和国认证认可条例》)以及技术规则和标准，对相关组织的产品、服务、管理体系、人员、过程、机构等进行的证据收集和评价，做出是否符合规定的要求的决定意见，颁发（）的规范活动。",
+    "type": "single",
+    "options": [
+      "符合性证明",
+      "认证性证明",
+      "认可性证明",
+      "管理体系证书2"
+    ],
+    "answer": "",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定是指与合格评定对象有关的规定要求是否得到满足的一种（）。",
+    "type": "single",
+    "options": [
+      "程序",
+      "方法",
+      "证实",
+      "结论"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定定义中的“要求”是指（）。",
+    "type": "single",
+    "options": [
+      "供方或采购方的规定",
+      "国家区域或国际标准",
+      "政府法规",
+      "以上都对"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "（）被称作国家质量基础设施(NationalQualitylnfrastructure，NQI）。",
+    "type": "single",
+    "options": [
+      "质量技术基础",
+      "质量相关实验室",
+      "质量人员",
+      "质量工具"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "ISO/IEC17000关于“认可”的定义指出：认可是一个权威机构对合格评定机构的（）的评价。",
+    "type": "single",
+    "options": [
+      "人员",
+      "范围",
+      "基础设施",
+      "能力"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认证是证实一个对象符合特定的标准和其他规范性文件的（）证明。",
+    "type": "single",
+    "options": [
+      "第一方",
+      "第二方",
+      "第三方",
+      "组组自我"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认证由（）进行，通常在评价(或审核)、检测、检验或评定后，正式确定产品、过程、体系或人员是否符合某个标准或规定的要求.",
+    "type": "single",
+    "options": [
+      "认证机构",
+      "CNAS",
+      "CANA",
+      "CCAA"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认可是（）的组织是否有能力提供规定的合格评定(如检测、检验或认证)服务给予独立的证明。",
+    "type": "single",
+    "options": [
+      "对实施认可评定",
+      "对实施合格评定",
+      "认证机构",
+      "有检测、检验能力"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "校准为检测活动提供测量（）的保证。",
+    "type": "single",
+    "options": [
+      "准确性",
+      "无误差性",
+      "溯源性",
+      "可行性"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "供方合格声明是（）的证明。",
+    "type": "single",
+    "options": [
+      "供方",
+      "组织自己",
+      "委托第三方出具",
+      "客户验厂"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "第一方合格评定活动(first-partyconformityassessmentactivity)是由（）的人员或组织进行的合格评定活动。",
+    "type": "single",
+    "options": [
+      "提供合格评定对象",
+      "使用合格评定对象",
+      "独立于合格评定对象",
+      "以上都不对"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "第二方合格评定活动(second-partyconformityassessmentactivity)是由在合格评定对象中（）的人员或组织进行的合格评定活动。",
+    "type": "single",
+    "options": [
+      "提供合格评定对象",
+      "具有使用方利益",
+      "独立于合格评定对象",
+      "以上都不对"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "第三方合格评定活动(third-partyconformityassessmentactivity)是由（）的人员或组织的人员或机构进行的合格评定活动。",
+    "type": "single",
+    "options": [
+      "独立于在对象中具有使用方利益",
+      "独立于提供合格评定对象",
+      "既独立于提供合格评定对象、又独立于在对象中具有使用方利益",
+      "以上都不对"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "同行评审(peerassessment)是指协议集团中其他机构和（）的代表依据规定要求对某机构的评审。",
+    "type": "single",
+    "options": [
+      "发证机构",
+      "候选机构",
+      "指定机构",
+      "随机选取的机构"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认证(certification)是指与产品、过程、体系或人员有关的（）证明。",
+    "type": "single",
+    "options": [
+      "第三方",
+      "第二方",
+      "第一方",
+      "以上都不对"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认可(accreditation)是指正式表明合格评定机构具备实施特定合格评定工作的能力的（）正明。",
+    "type": "single",
+    "options": [
+      "第三方",
+      "第二方",
+      "第一方",
+      "以上都不对"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "监督(surveillance)是指作为保持符合性说明有效性的基础的对合格评定活动的系统性（）。",
+    "type": "single",
+    "options": [
+      "重复",
+      "审核",
+      "测量",
+      "检测"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定结果的等效(equivalenceofconformityassessmentresults)指不同合格评定结果在就相同规定要求提供同等水平的符合性保证方面的（）。",
+    "type": "single",
+    "options": [
+      "适宜性",
+      "有效性",
+      "充分性",
+      "A+B"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "自愿性产品认证，分为（）方式。",
+    "type": "single",
+    "options": [
+      "强制执行",
+      "国家统一推行",
+      "机构自愿开展",
+      "B+C"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "截至2017年，中国合格评定国家认可委员会建立了认证机构、实验室和检验机构认可三大门类（）项基本认可制度、（）项专项认可制度和（）项分项认可制度。",
+    "type": "single",
+    "options": [
+      "8、12、35",
+      "8、12、26",
+      "12、26、35",
+      "8、12、34"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "中国国家旅游景区评定依据中国旅游景区质量等级，把中国旅游景区划分为（）进行评价。",
+    "type": "single",
+    "options": [
+      "三级",
+      "四级",
+      "五级",
+      "六级"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定的概念所关注的是（）。",
+    "type": "single",
+    "options": [
+      "符合要求",
+      "满足规定要求",
+      "符合标准要求",
+      "合格"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "“合格评定”这一概念关注的是（）",
+    "type": "single",
+    "options": [
+      "符合要求",
+      "合格",
+      "满足要求",
+      "满足规定要求"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "关于合格评定实施的（）是合格评定制度。",
+    "type": "multiple",
+    "options": [
+      "合格评定实施的规则",
+      "合格评定实施的程序",
+      "合格评定实施的管理",
+      "合格评定实施的规定"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "证明范围是证明所覆盖的合格评定对象的（）。",
+    "type": "multiple",
+    "options": [
+      "范围",
+      "特性",
+      "说明",
+      "文件"
+    ],
+    "answer": "AB",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定的原则有（）．",
+    "type": "multiple",
+    "options": [
+      "统一原则",
+      "有限干预原则",
+      "协调一致原则",
+      "遵守国际准则的原则"
+    ],
+    "answer": "",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定还可能存在其他活动，例如（）等。",
+    "type": "multiple",
+    "options": [
+      "新能源评价",
+      "二方评价",
+      "工作评价与检查",
+      "碳足迹核查"
+    ],
+    "answer": "ABD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "承认是对（）提供的合格评定结果的有效性的认同。",
+    "type": "multiple",
+    "options": [
+      "组织自己",
+      "供应商",
+      "机构",
+      "另一人员"
+    ],
+    "answer": "CD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "复核是针对合格评定对象满足规定要求的情况，对（）活动及其结果的适宜性、充分性和有效性进行的验证。",
+    "type": "multiple",
+    "options": [
+      "选取",
+      "检查",
+      "确定",
+      "审核"
+    ],
+    "answer": "AC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "我国目前开展的合格评定主要包括（）。",
+    "type": "multiple",
+    "options": [
+      "认可",
+      "检验",
+      "检测",
+      "认证"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "暂停是符合性说明对于（）的暂时无效。",
+    "type": "multiple",
+    "options": [
+      "部分特定证明范围",
+      "客户经营活动范围",
+      "客户产品与经营范围",
+      "全部特定证明范围"
+    ],
+    "answer": "AD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "我国合格评定的工作机制是（），",
+    "type": "multiple",
+    "options": [
+      "统一管理",
+      "共同实施",
+      "年度工作会议制度",
+      "部际联席会议制度"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定与（）等其他领域相互影响，本国际标准没有规定合格评定的界限，以保持其灵活性。",
+    "type": "multiple",
+    "options": [
+      "管理体系",
+      "计量",
+      "标准化",
+      "统计"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定活动可以是（）等，除此之外还可以按其基本概念拓展出其他类型的活动。",
+    "type": "multiple",
+    "options": [
+      "认证",
+      "认可",
+      "检验(也称检查）",
+      "检测、校准"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "\"检测”的概念包括（）的相关活动。",
+    "type": "multiple",
+    "options": [
+      "监视",
+      "测定",
+      "校准",
+      "测量"
+    ],
+    "answer": "CD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "除了检验检测和认证，合格评定还可能存在其他活动，例如供方符合性声明，碳足迹、5-碳核查、水足迹、温室气体、节能、新能源等评价或（）等。",
+    "type": "multiple",
+    "options": [
+      "审核",
+      "审查",
+      "自我声明",
+      "二方评价"
+    ],
+    "answer": "BD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "质量基础设施的三个要素是（）。",
+    "type": "multiple",
+    "options": [
+      "计量",
+      "标准化",
+      "合格评定",
+      "检测"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "按实施合格评定的主体区分可分为（）。",
+    "type": "multiple",
+    "options": [
+      "第一方合格评定活动",
+      "第二方合格评定活动",
+      "第三方合格评定活动",
+      "市场监管部门合格评定活动"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认证是与（）有关的第三方证明，证明认证对象符合相关技术规范、标准或技术法规要求的合格评定活动。",
+    "type": "multiple",
+    "options": [
+      "产品",
+      "过程",
+      "体系",
+      "人员"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "典型的认证机构有哪些？（）",
+    "type": "multiple",
+    "options": [
+      "产品认证组织",
+      "服务认证组织",
+      "管理体系认证组织",
+      "过程能力认证组织"
+    ],
+    "answer": "AC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检验也被称为检查，有时也称为审查，是检验产品设计、产品、过程并确定其与特定要求的符合性或根据专业判断确定其与规定要求的符合性的检查，通常是对与要求有关的（）的评定。",
+    "type": "multiple",
+    "options": [
+      "人员",
+      "设施",
+      "技术",
+      "方法"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检测是按照程序确定合格评定对象的一个或多个特性的活动，主要适用于（）的检测，如材料的检测、评价产品的安全性检测等检测(例如防爆电器的防爆性检测)。",
+    "type": "multiple",
+    "options": [
+      "材料",
+      "过程",
+      "顾客要求",
+      "产品"
+    ],
+    "answer": "ABD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检测方法包括（）。",
+    "type": "multiple",
+    "options": [
+      "完全破坏性评价",
+      "非破坏性的评价",
+      "部分破坏性评价",
+      "重复利用性评价"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "校准是在规定条件下为确定测量仪器或测量系统所指示的（）与对应的由标准所复现的量值之间关系的一组操作。",
+    "type": "multiple",
+    "options": [
+      "示值",
+      "实物量具",
+      "参考物质所代表的量值",
+      "波动值"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "管理体系是指建立（），并实现它们之间的相互关联或相互作用的一组要素。",
+    "type": "multiple",
+    "options": [
+      "指标",
+      "方针",
+      "目标",
+      "过程"
+    ],
+    "answer": "BC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "审核是一种评价管理体系有效性的方法，以识别（）是否满足要求。",
+    "type": "multiple",
+    "options": [
+      "风险",
+      "组织职能",
+      "内部运行",
+      "确定"
+    ],
+    "answer": "AD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "为了有效地进行管理体系审核，需要收集（）客观证据。",
+    "type": "multiple",
+    "options": [
+      "全面的",
+      "定量的",
+      "与准则或规定有关的",
+      "定性的"
+    ],
+    "answer": "BCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定活动相关的人员指从事（）等工作人员。",
+    "type": "multiple",
+    "options": [
+      "认证",
+      "检验",
+      "检测",
+      "审核评审"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "机构指从事合格评定活动的组织。以下属于“机构”的是（）。",
+    "type": "multiple",
+    "options": [
+      "咨询机构",
+      "认证机构",
+      "检测机构",
+      "检验机构"
+    ],
+    "answer": "BCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "以下属于合格评定对象的是（）．",
+    "type": "multiple",
+    "options": [
+      "碳足迹",
+      "水足迹",
+      "过程",
+      "管理体系"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "实施合格评定制度有利于提高社会经济运行的有效性和社会对（）结果的接受程度。",
+    "type": "multiple",
+    "options": [
+      "认证",
+      "检验检测",
+      "地方政府",
+      "产品质量"
+    ],
+    "answer": "AB",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检验(检查)和认证机构需要的支持性活动有哪些？（）",
+    "type": "multiple",
+    "options": [
+      "专业实验室为其检验和认证活动提供技术支持",
+      "专业检查员",
+      "其他关键人员",
+      "员工培训"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认可机构需要的支持资源可能包括（），",
+    "type": "multiple",
+    "options": [
+      "利用作为技术、特定产品、特定管理或其他专业方面评审员的专家",
+      "利用国家计量基础设施",
+      "利用国际区域互认协议(MRAs)成员资格",
+      "信息服务"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定(conformityassessment)是指对与产品、（）、人员或机构有关的规定要求得到满足的证明。",
+    "type": "multiple",
+    "options": [
+      "过程",
+      "体系",
+      "服务",
+      "过程要素"
+    ],
+    "answer": "AB",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定制度(conformityassessmentsystem)是关于合格评定实施的（），",
+    "type": "multiple",
+    "options": [
+      "规则",
+      "程序",
+      "管理",
+      "规定"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定制度与合格评定方案，均可以在（）的层面上运作。",
+    "type": "multiple",
+    "options": [
+      "国际",
+      "区域",
+      "国家",
+      "国家之下"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "复核(review)是指针对合格评定对象满足规定要求的情况，对选取和确定活动及其结果的（）进行的验证。",
+    "type": "multiple",
+    "options": [
+      "符合性",
+      "适宜性",
+      "充分性",
+      "有效性"
+    ],
+    "answer": "BCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定对象提供者向（）提出的、由该机构重新考虑已做出的涉及该对象的决定的请求。",
+    "type": "multiple",
+    "options": [
+      "合格评定机构",
+      "认证机构",
+      "第三方机构",
+      "认可机构"
+    ],
+    "answer": "AD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "目前我国已经建立了与国际接轨的产品认证、管理体系认证、人员认证、服务认证和合格评定机构认可制度，已加人各个国际、区域相关合格评定组织，如（）。",
+    "type": "multiple",
+    "options": [
+      "国际实验室认可合作组织(ILA",
+      "国际认可论坛(IAF)",
+      "亚太实验室认可合作组织(APLA",
+      "国际认证联盟(IQNet)"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检测实验室主要包括（），在开展检测业务活动中对产品的实际质量特性给出可信、可靠的证明。",
+    "type": "multiple",
+    "options": [
+      "公益性政府检测实验室",
+      "经营性社会检测实验室",
+      "个人检测实验室",
+      "企业自有检测实验室"
+    ],
+    "answer": "ABD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "ISO/IEC17000关于合格评定的定义和解释对实际使用该概念提供了足够的灵活性，以确保合格评定得到有效、广泛的使用。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "认可机构不是合格评定机构。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "认可机构的权力通常源自政府。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "投诉(complaint)是指任何人员或组织对合格评定机构或认可机构做出的、与该机构活动有关的、并希望得到答复的、不同于申诉的不满表达．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "合格评定结果的接受(acceptanceofconformityassessmentresults)指对另一人员提供的合格评定结果的使用。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "中国政府对涉及安全、卫生、健康、环保和消费者保护的全部产品，实施强制性认证制度(CCC认证)。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "检验活动是对产品、过程、服务或安装的审查，或对其设计的审查，并确定其与特定要求的适宜性，或在专业判断的基础上确定其与通用要求的适宜性。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "检验活动覆盖的范围非常广泛，有些检验活动很直观，如进出口商品检验中的计数、计量等；有些是在利用检测数据、以往经验和统计分析等基础上对检验对象进行符合性判定，如压力容器的安全特性与质量状态的检验等；也有些检验活动是通过检查、监视与测量并依据经验或技术积累的数据进行判断，如各类机械零部件的失效分析、商品检验中的残损鉴定等。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "核查活动是一项新兴的合格评定活动。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "碳核查、节能量审核、清洁生产审核、再制造产品认定都属于核查活动。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "中国合格评定国家认可委员会(CNAS)是认可机构。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "认证认可既是世界贸易组织(WTO)框架下消除贸易壁垒的便利工具，也是各国政府间关于市场准人、贸易平衡等贸易磋商谈判的重要议题。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "截至2019年5月底，全国共有认证认可和检验检测机构3.3万家，累计颁发各类有效认证证书218.6万张，获证组织67.5余万家。（）8-",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第一章 合格评定概述",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "国家质量基础设施的基本特性中不包括哪个要素（）。",
+    "type": "single",
+    "options": [
+      "评审",
+      "标准",
+      "认证认可",
+      "计量"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "按标准使用范围分为（）。",
+    "type": "multiple",
+    "options": [
+      "国际标准",
+      "区域标准",
+      "国家标准",
+      "行业标准"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "国家质量基础设施包括以下哪些？（）",
+    "type": "multiple",
+    "options": [
+      "标准",
+      "计量",
+      "认证认可",
+      "检验检测"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "建立国家质量基础设施的必要性有（）。",
+    "type": "multiple",
+    "options": [
+      "应对经济全球化带来的挑战",
+      "驱动创新和提升竞争力",
+      "保护消费者",
+      "协助监管机构履行职责"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "国家质量基础设施NQI基本构成要素（）及特征？",
+    "type": "multiple",
+    "options": [
+      "标准化",
+      "计量",
+      "认证认可",
+      "检验检测"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "（）是国家质量基础设施NQI基本特征。",
+    "type": "multiple",
+    "options": [
+      "系统性",
+      "架构性",
+      "基础性",
+      "综合性"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "计量的作用意义（）。",
+    "type": "multiple",
+    "options": [
+      "计量是社会进步的重要基石",
+      "计量是科学技术的基础，是人类认识世界的工具",
+      "计量与生产计量对工业生产的作用和意义明显",
+      "计量是保证国民经济正常运行和公平贸易的基础，计量支撑国防建设，事关国家核心利益"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "按标准内容的不同，可分为（）。",
+    "type": "multiple",
+    "options": [
+      "技术标准",
+      "管理标准",
+      "工作标准",
+      "推荐性标准"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "国家质量基础设施(NationalQualityInfrastructure，NQI)是指一个国家建立和执行（）等所需的质量体制框架的统称，包括法规体系、管理体系、技术体系等。",
+    "type": "multiple",
+    "options": [
+      "标准",
+      "计量",
+      "认证认可",
+      "检验检测"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "计量的分类按工作性质可分为（）。",
+    "type": "multiple",
+    "options": [
+      "科学计量",
+      "工程计量",
+      "行业计量",
+      "法制计量"
+    ],
+    "answer": "ABD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "标准按约束程度的不同，可分为（）。",
+    "type": "multiple",
+    "options": [
+      "自愿性标准",
+      "强制性标准",
+      "推荐性标准",
+      "指导性技术文件"
+    ],
+    "answer": "BCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "从国家质量基础设施概念的产生和发展过程来看，国家质量基础设施还具有系统性、技术性、制度性、基础性、国际性等多重属性。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "计量、标准、合格评定各要素之间相互作用和相互支撑，构成一个完整的技术框架。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "我国已加入国际标准化组织（ISO），但未加人国际电工委员会（IEC）。",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "国家质量基础设施是国家建立和执行标准、计量、认证认可、检验检测等所需的总体架构的统称。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "请描述合格评定中建立国家质量基础设施的作用有哪些。",
+    "type": "essay",
+    "options": [],
+    "answer": "",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "问答题"
+    ]
+  },
+  {
+    "content": "解析：答：建立国家质量基础设施主要作用有五点，包括：1、应对经济全球化带来的挑战2、驱动创新，提升竞争力3、保护消费者4、协助监管机构履行职责5、协助经济发展和促进区域合作。16-",
+    "type": "essay",
+    "options": [],
+    "answer": "",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第二章 合格评定与国家质量基础设施",
+    "tags": [
+      "问答题"
+    ]
+  },
+  {
+    "content": "GB/T27065，IDTISO/IEC17065是（）。",
+    "type": "single",
+    "options": [
+      "合格评定产品认证机构的要求》",
+      "合格评定过程认证机构的要求》",
+      "合格评定服务认证机构的要求》",
+      "合格评定产品、过程和服务认证机构的要求》"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "处置误用符合性标志需要考虑的因素有（）。",
+    "type": "single",
+    "options": [
+      "误用的严重程度；误用的主观意识（是故意，还是无意）",
+      "产品是否有危害",
+      "标示是否美观，易分辨",
+      "A+B"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "2001年ISO/CASCO推出了开展合格评定活动的基本方法，即（）。",
+    "type": "single",
+    "options": [
+      "合格评定原则",
+      "认证与认可方案",
+      "合格评定功能法",
+      "合格评定方法"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "“合格评定工具箱”是由（）制订的一系列有关合格评定的国际标准和文件。",
+    "type": "single",
+    "options": [
+      "国际标准化组织合格评定委员会",
+      "国际标准化组织",
+      "合格评定委员会",
+      "合格评定标准化委员会"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "CASCO的中文名称是（）。，",
+    "type": "single",
+    "options": [
+      "合格评定组织",
+      "国际标准化合格评定委员会",
+      "国际标准化组织",
+      "合格评定标准化组织"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "ISO/IEC17000系列合格评定标准和指南中基本文件是供指导起草（）的基本标准和指南。",
+    "type": "single",
+    "options": [
+      "通用文件",
+      "技术功能文件",
+      "管理文件",
+      "A+B"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "《合格评定产品认证基础和产品认证方案指南》标准号是（）。",
+    "type": "single",
+    "options": [
+      "GB/T27007,IDTISO/IEC17007",
+      "GB/T27067， IDTISO/IEC17067",
+      "GB/T27028，IDTISO/IECGuide28",
+      "GB/T27061, IDTISO/IEC17061"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "依据多个管理体系标准对同一认证组织进行审核，称为（）。电一电号电号电号滩",
+    "type": "single",
+    "options": [],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "GB/T27001，IDTISO/PAS17001是（）。",
+    "type": "single",
+    "options": [
+      "合格评定管理体系的使用原则和要求》",
+      "合格评定信息公布原则和要求》",
+      "合格评定公正性原则和要求》",
+      "合格评定保密性原则和要求》"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "GB/T27023《第三方认证制度中标准符合性的表示方法》中符合性的表示方法有（）",
+    "type": "single",
+    "options": [],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "由独立于客户和依赖认证的各方的审核组织实施的、对客户的管理体系进行以认证为目的的审核是（）。",
+    "type": "single",
+    "options": [
+      "认证审核",
+      "审核",
+      "内部审核",
+      "管理审核"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "机构应（）识别其公正性的风险。这些风险可能源于其自身的活动或各种关系，或者源于其工作人员的关系。",
+    "type": "single",
+    "options": [
+      "定期",
+      "持续不断的",
+      "每两年",
+      "每年"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "机构应对其合格评定活动的（）负责，且不应允许来自商业、财务或其他各方面的压力影响其公正性。",
+    "type": "single",
+    "options": [
+      "公正性",
+      "经济性",
+      "准确性",
+      "合同协议"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "国际标准化合格评定委员会(CASCO)作为（）的重要内设机构之一，CASCO负责在合格评定范畴制定国际标准和指南。",
+    "type": "single",
+    "options": [
+      "IAF",
+      "IQNet",
+      "ISOI",
+      "IECEE）ISO/CASCO。这些成员中既有发达国家，也有发展中国家，其中，76名是积极成员(P成员)，31名是观察成员(0成员)。",
+      "115",
+      "151",
+      "160",
+      "156"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "使用（）对涉及能力验证试验方案的选择和使用的工具箱很有用。",
+    "type": "single",
+    "options": [
+      "ISO/IEC17025《检测和校准实验室能力的通用要求》",
+      "ISO/IEC17020《合格评定各类检验机构的运作要求》",
+      "ISO/IEC17030《合格评定第三方符合性标志的通用要求》",
+      "ISO/IEC17023《第三方认证制度中标准符合性的表示方法》"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "ISO/IEC17000：2004《合格评定词汇和通用原则》对应的我国的国家标准是（），",
+    "type": "single",
+    "options": [
+      "GB/T17000-2005",
+      "GB/T17000-2006",
+      "GB/T27000-2005",
+      "GB/T27000-2006"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定被视为是一项对与（）有关的规定要求满足程度的一系列技术评价与证明的活动。",
+    "type": "single",
+    "options": [
+      "法律法规",
+      "标准",
+      "技术文件",
+      "行业要求"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定功能法的确定的目的就是要科学合理地评价申请组织的产品、服务.过程、管理体系等要求与规定要求的（）。",
+    "type": "single",
+    "options": [
+      "一致性",
+      "吻合性",
+      "适宜性",
+      "符合性"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "“证明”用于表明合格评定的（）。",
+    "type": "single",
+    "options": [
+      "证据",
+      "结果",
+      "符合",
+      "通过"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "（）作为一种通用表述被用作“已证实满足规定要求”的传达手段。",
+    "type": "single",
+    "options": [
+      "符合性说明",
+      "符合性证明",
+      "认定说明",
+      "认定证明"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "GB/T27000将检测定义为按照程序确定合格评定对象的一个或多个特性的活动。其中，程序被定义为进行某项活动或过程所规定的（）。",
+    "type": "single",
+    "options": [
+      "方法",
+      "途径",
+      "文件",
+      "要求"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "审核准则被用作判断（）的依据。",
+    "type": "single",
+    "options": [
+      "符合性",
+      "适宜性",
+      "有效性",
+      "系统性证能力要求来进行，充分运用（）的专业能力，体现产品认证的特点。",
+      "检测机构人员",
+      "产品认证工厂检查员",
+      "审核员",
+      "顾客代表"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "服务认证评价应根据认证方案的安排组建并委派能胜任的评价组，以下不是应考虑的内容的是（），",
+    "type": "single",
+    "options": [
+      "考虑由该认证领域的专业审查员与非专业审查员组成评价组，实施服务特性的检验或检测",
+      "由非专业审查员承担服务特性的公开检验或者检测",
+      "由专业审查员承担服务特性的公开检验或者检测",
+      "由专业审查员与非专业审查员分担服务特性的暗访"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "服务认证评价应采用（）的规定对服务实施合格评定，主要包括特定的服务特性检验和服务管理审核。",
+    "type": "single",
+    "options": [
+      "产品认证方案",
+      "服务认证方案",
+      "产品认证标准",
+      "服务认证标准"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "服务特性评价应该在完成服务管理评价（）进行。",
+    "type": "single",
+    "options": [
+      "期间",
+      "之前",
+      "之后",
+      "以上都不对"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "在GB/T17024《合格评定人员认证机构通用要求》中对评价的定义是：为了作出（），对人员满足认证制度要求的情况进行评估的过程。",
+    "type": "single",
+    "options": [
+      "认证决定",
+      "认证结论",
+      "合格评定",
+      "认证要求"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "以下不属于典型的人员能力评价方法的是（）。",
+    "type": "single",
+    "options": [
+      "正面和负面的反馈",
+      "面谈",
+      "观察",
+      "见证"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "信息技术评价指使用信息技术对客户组织开展的（）活动.",
+    "type": "single",
+    "options": [
+      "审核或评价",
+      "审核",
+      "评价",
+      "认证"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "远程审核或评价是指使用信息技术，不在（）进行的审核或评价活动。",
+    "type": "single",
+    "options": [
+      "同一时区",
+      "同一国家",
+      "同一物理地点",
+      "以上都对"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "对服务和过程认证，确定方案的监督环节宜包括对管理体系的（），以及对服务与过程的周期性评价。",
+    "type": "single",
+    "options": [
+      "不定期审核",
+      "再认证",
+      "首次认证",
+      "周期性审核"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "同行评审也称作同行评价，是用于确定（）是否符合其希望参加的团体的成员资格的一系列要求的过程。",
+    "type": "single",
+    "options": [
+      "个人或组织",
+      "组织和个人",
+      "组织",
+      "个人"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "（）将决定是否有必要进行定期审核以及对其成员进行重新评审。",
+    "type": "single",
+    "options": [
+      "认证机构",
+      "团体",
+      "组织",
+      "个人"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认可是正式表明合格评定机构具备实施特定合格评定工作的能力的（），是对合格评定机构满足所规定要求的一种证实，也是对信任的证实。",
+    "type": "single",
+    "options": [],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认可是一项合格评定技术，它是（）对合格评定机构的符合性的评审。",
+    "type": "single",
+    "options": [
+      "认证机构",
+      "第三方机构",
+      "行业协会",
+      "CNAS"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "以下不属于典型的认可活动的内容的是（）。",
+    "type": "single",
+    "options": [
+      "产品评审",
+      "见证评审",
+      "文件评审",
+      "办公室评审"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认可机构开展认可业务使用的工作文件包含了一系列的认可活动应遵循的准则、程序、规定、要求和指南，其中GC系列属于（）。",
+    "type": "single",
+    "options": [
+      "认可方案",
+      "认可指南",
+      "认可规范",
+      "认可申请"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "以认证为例，认证评定报告要求认证机构应将评定的意见和结果报告给（），并提供正式的认证文件。",
+    "type": "single",
+    "options": [
+      "认证机构",
+      "客户",
+      "评定专家组",
+      "以上都对"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "正式的认证文件应包括认证机构（）的签名或其他授权签署。",
+    "type": "single",
+    "options": [
+      "指定的负责人",
+      "评审组组长",
+      "法人",
+      "认证部负责人"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "当产品检测不合格时，认证机构可安排（）。",
+    "type": "single",
+    "options": [
+      "产品返修",
+      "产品检测复试",
+      "产品返工",
+      "产品让步"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "（）应确保审核报告的编制，并应对审核报告的内容负责。电电Y电",
+    "type": "single",
+    "options": [],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "在合格评定过程中需要采取一系列风险控制技术和方法，使合格评定能够提供有能力的、一致的和公正的风险防范和管理措施，确保合格评定的（）。",
+    "type": "single",
+    "options": [
+      "公信力",
+      "权威性",
+      "有效性",
+      "真实性"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "CNAS依据GB/T27011《合格评定认可机构通用要求》及相关认可规范要求，对被认可机构的管理与实施能力进行风险评价，确定其风险等级，进行风险分级管理。从认可监督评审频次、见证项目数量、抽样量、现场评审人日数等方面体现认可风险分级管理的差别，对A级认证机构进行（）。",
+    "type": "single",
+    "options": [
+      "信任管理",
+      "正常管理",
+      "加强管理",
+      "以上都适用"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "CNAS依据GB/T27011《合格评定认可机构通用要求》及相关认可规范要求，对被认可机构的管理与实施能力进行风险评价，确定其风险等级，进行风险分级管理，从认可监督评审频次、见证项目数量、抽样量、现场评审人日数等方面体现认可风险分级管理的差别，对B级认证机构采取（）。",
+    "type": "single",
+    "options": [
+      "信任管理",
+      "正常管理",
+      "加强管理",
+      "以上都适用"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "CNAS依据GB/T27011《合格评定认可机构通用要求》及相关认可规范要求，对被认可机构的管理与实施能力进行风险评价，确定其风险等级，进行风险分级管理。从认可监督评审频次、见证项目数量、抽样量、现场评审人日数等方面体现认可风险分级管理的差别，，对C级认证机构（）：",
+    "type": "single",
+    "options": [
+      "信任管理",
+      "正常管理",
+      "加强管理",
+      "以上都适用"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "对受审核方确定风险管理的方法的审核不宜作为一个孤立的活动来实距，宜隐含在对（）的整个审核过程中，包括对最高管理者的访谈。",
+    "type": "single",
+    "options": [
+      "文件",
+      "管理体系",
+      "现场",
+      "产品范围"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "以下不属于对受审核方基于风险控制的审核安排应该有的工作的是（）。",
+    "type": "single",
+    "options": [
+      "评审组织如何应对其所确定的风险",
+      "确认风险的识别过程可信",
+      "确认风险得到正确的确定和管理",
+      "确认风险已全部消除"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定的不符合项指在合格评定中发现的未满足（）的问题。",
+    "type": "single",
+    "options": [
+      "规定要求",
+      "机构要求",
+      "行业标准",
+      "组织内部文件"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "严重不符合是指影响管理体系实现（）的能力的不符合。",
+    "type": "single",
+    "options": [
+      "销售业绩",
+      "预期结果",
+      "绩效",
+      "产品质量"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "对发现的评定对象不符合或不合格，应通知负责该对象的人员或组织（例如管理负责人或者供方）并由其进行必要的整改以（）。",
+    "type": "single",
+    "options": [
+      "纠正",
+      "预防",
+      "符合要求",
+      "满足标准"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认证机构应验证所采取的任何纠正和纠正措施的有效性，可以通过审查客户提供的文件化信息，或在必要时实施现场验证来验证纠正和纠正措施的（）。验证活动通常由审核组成员完成。",
+    "type": "single",
+    "options": [
+      "有效性",
+      "适宜性",
+      "符合性",
+      "以上都不对"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定活动通过颁发符合性声明书，以证明评定结果。可采用（）等描述方式。",
+    "type": "single",
+    "options": [
+      "符合性说明",
+      "符合性声明",
+      "符合性证书",
+      "B+C"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "符合性证书是按照（）认证制度的程序为符合特定标准或其他技术规范的产品或服务颁发的证明文件。",
+    "type": "single",
+    "options": [
+      "第三方",
+      "第二方",
+      "第一方",
+      "以上都对"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "符合性证书提供的信息应能使证书与其所依据的（）联系起来。",
+    "type": "single",
+    "options": [
+      "标准",
+      "试验结果",
+      "要求",
+      "试验准则"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "符合性标志是指按照（）制度的程序，为符合特定标准或其他技术规范的产品或服务而使用或颁发的、经过合法注册的认证标志。",
+    "type": "single",
+    "options": [
+      "CCAA",
+      "CNAS",
+      "第三方认证",
+      "组织内部"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认证机构应正确地控制其（），并采取措施处理认证状态的错误引用或认证文件、标志或审核报告的误导性使用。",
+    "type": "single",
+    "options": [
+      "认证人员",
+      "所有权",
+      "认证程序",
+      "认证方案"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "根据合格评定功能法的要求，在“证明”的功能完成时合格评定即可结束，但是若需要提供持续的符合性保证，则可使用（）功能。",
+    "type": "single",
+    "options": [
+      "确定",
+      "监督",
+      "复核",
+      "选取"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "（）被定义为合格评定活动的系统性重复，是维持符合性声明书有效性的依据。",
+    "type": "single",
+    "options": [
+      "选取",
+      "复核",
+      "证明",
+      "监督"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "市场监督是一种特定形式的（）证明活动。",
+    "type": "single",
+    "options": [
+      "后期",
+      "期中",
+      "前期",
+      "随机"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "测量分析(也称“测量不确定度分析”或“测量系统分析”）是在系统运行的条件下，评价（）不确定度的一套方法。",
+    "type": "single",
+    "options": [
+      "检验过程",
+      "计量器具",
+      "测量系统",
+      "测量方法"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "测量分析可将各种来源的变差量化，以下属于测量过程中的变差来源的是（）。",
+    "type": "single",
+    "options": [
+      "测量人员的变差",
+      "测量过程的变差",
+      "测量仪器自身的变差",
+      "以上都是"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "过程能力(PC)是指过程在（）方面的能力。",
+    "type": "single",
+    "options": [
+      "生产效率",
+      "加工质量",
+      "工序衔接",
+      "人员胜任"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "过程能力分析用来评价过程连续产生符合规范的输出的能力，并估计预期的（）的数量。",
+    "type": "single",
+    "options": [
+      "不合格品",
+      "合格品",
+      "半成品",
+      "成品"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "当数据是（产品或过程的)可度量的变量，且处于统计控制状态时，过程的固有变异以过程的“离散程度”表示，并通常以过程分布的六倍标准差(6b)来测量。如果过程数据是呈正态分布（“钟形”分布)的变量，在理论上，这种离散程度将包含总体的（）。",
+    "type": "single",
+    "options": [
+      "0.9955",
+      "0.9963",
+      "0.9973",
+      "0.9983"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "Cp是广泛应用于计量数据的能力指数，它的计算方法是Cp=T/（）。",
+    "type": "single",
+    "options": [
+      "2 o",
+      "3 o",
+      "4o",
+      "6 o"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "回归分析将所关心的特性(通常称为“响应变量”）的性能与（）联系起来。",
+    "type": "single",
+    "options": [
+      "同期的原因",
+      "潜在的原因",
+      "已知的原因",
+      "往期的原因"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "可靠性分析就是将工程分析方法应用于评价、预计和保证所研究的产品或系统在某一段时间（）运行。",
+    "type": "single",
+    "options": [
+      "无故障",
+      "低故障率",
+      "不间歇",
+      "以上都对"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认证活动面临的风险可能存在于（）。",
+    "type": "multiple",
+    "options": [
+      "获证客户做出的误导性声明",
+      "标志的不当使用",
+      "合格评定的选取，过程中的抽样",
+      "合格评定的公正性"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定检测机构所必需的要素有（）。",
+    "type": "multiple",
+    "options": [
+      "有能力的人员",
+      "经过恰当维护和校准的设备",
+      "经过确认的方法，可重复并可再现",
+      "检测产品的抽样和处置"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "典型的审核过程可有下列内容（）。",
+    "type": "multiple",
+    "options": [
+      "识别信息源",
+      "根据信息确定审核证据",
+      "确定审核发现",
+      "做出审核结论"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定的监督阶段的结果可以是对以前合格评定结果的（）。",
+    "type": "multiple",
+    "options": [
+      "保持",
+      "暂停",
+      "撤销",
+      "变更23A"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "对认证人员能力评价的方法有（）。",
+    "type": "multiple",
+    "options": [
+      "正面和负面的反馈",
+      "面谈",
+      "审核后评审",
+      "测试"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "条件抽样依赖于合格评定组织相关人员的（）。",
+    "type": "multiple",
+    "options": [
+      "知识",
+      "技能",
+      "经验",
+      "感觉"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检验方法可以是（）。",
+    "type": "multiple",
+    "options": [
+      "人工检验",
+      "理化检验",
+      "感官检验",
+      "仪器检验"
+    ],
+    "answer": "BC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定报告应包括（）。",
+    "type": "multiple",
+    "options": [
+      "评审依据或要求",
+      "所进行的确定活动的详细描述",
+      "对活动结果的详细描述",
+      "使用资源的详细描述"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "典型的审核抽样步骤包括（）。",
+    "type": "multiple",
+    "options": [
+      "选择抽样方法",
+      "确定样本量",
+      "进行抽样活动",
+      "收集、评价和报告结果并形成文件"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定的确定活动的特征应是（）过程。",
+    "type": "multiple",
+    "options": [
+      "系统的",
+      "正规的",
+      "独立的",
+      "形成文件的"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定工具箱中的系列标准从功能和作用角度可分为（）三种类型。",
+    "type": "multiple",
+    "options": [
+      "指导文件",
+      "基本文件",
+      "通用文件",
+      "技术功能文件"
+    ],
+    "answer": "BCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定过程由（）功能活动有序组成。",
+    "type": "multiple",
+    "options": [
+      "选取",
+      "确定",
+      "复核与证明",
+      "监督(认证方案有规定时)"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定功能法的选取包括选取方案、（）、选取体系的要求数量、抽样方案要求、选取评价的对象等。",
+    "type": "multiple",
+    "options": [
+      "选取评价方法",
+      "选取评价类别",
+      "选取评价要素",
+      "选取评价性质"
+    ],
+    "answer": "AC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定对象可能是（）。",
+    "type": "multiple",
+    "options": [
+      "大量的相同物品",
+      "正在进行的生产",
+      "一个连续的过程或体系",
+      "可能涉及多个场所"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "确定活动的输出由确定活动中产生的所有信息和确定功能的所有输入组成，并通常按照便于实施（）活动的方式进行组织。",
+    "type": "multiple",
+    "options": [
+      "审核",
+      "复核",
+      "证明",
+      "评价24"
+    ],
+    "answer": "BC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "复核是针对合格评定对象满足规定要求的情况下，对合格评定活动的选取与确定活动及其结果的（）进行的验证。",
+    "type": "multiple",
+    "options": [
+      "适宜性",
+      "一致性",
+      "充分性",
+      "有效性"
+    ],
+    "answer": "ACD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "复核与证明是对合格评定对象的满足程度（）。",
+    "type": "multiple",
+    "options": [
+      "验证",
+      "审查",
+      "决定",
+      "评审"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "复核也可称为（）。",
+    "type": "multiple",
+    "options": [
+      "复查",
+      "审查",
+      "核查",
+      "审定"
+    ],
+    "answer": "BCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "在进行合格评定过程中，可能用到的抽样方法是（）。",
+    "type": "multiple",
+    "options": [],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检验按生产过程的顺序分类可分为（），",
+    "type": "multiple",
+    "options": [
+      "进货检验",
+      "过程检验",
+      "最终检验",
+      "型式试验"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检验按被检产品的数量分类可分为（）．",
+    "type": "multiple",
+    "options": [
+      "半数检验",
+      "全数检验",
+      "目视检验",
+      "抽样检验"
+    ],
+    "answer": "BD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检验按检验形式分类可分为（）。",
+    "type": "multiple",
+    "options": [
+      "自检",
+      "互检",
+      "专检",
+      "工序检验"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "在GB/T27000将检查定义为审查产品（）并确定其与特定要求的符合性，或根据专业判断确定其与通用要求的符合性的活动。",
+    "type": "multiple",
+    "options": [
+      "设计",
+      "产品",
+      "过程",
+      "安装"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "对过程的检查可以包括对（）的检查。",
+    "type": "multiple",
+    "options": [
+      "人员",
+      "设施",
+      "技术",
+      "方法"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "GB/T19011将审核活动视为（）的过程，是获取审核证据并客观评价审核证据以确定符合审核准则的程度的一系列活动。",
+    "type": "multiple",
+    "options": [
+      "系统",
+      "独立",
+      "文件化",
+      "信息化"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "审核证据可以是能够被验证的与审核准则有关的（）或审核准则相关的其他信息。",
+    "type": "multiple",
+    "options": [
+      "记录",
+      "事实陈述",
+      "音频",
+      "报告"
+    ],
+    "answer": "AB",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "评价是在GB/T27065和GB/T27024中使用的术语，包括了合格评定功能法的（）两个阶段的方法，其适用范围覆盖了收集符合性证据相关的一系列活动。",
+    "type": "multiple",
+    "options": [
+      "选取",
+      "复核与证明",
+      "监督(认证方案有规定时）",
+      "确定"
+    ],
+    "answer": "AD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "产品认证评价一般包括（），这些活动都应依据相应的产品认证实施规则进行。",
+    "type": "multiple",
+    "options": [
+      "检测机构进行的产品测试",
+      "检测机构进行的工厂检查",
+      "工厂检查员进行的工厂检查",
+      "工厂检查员进行的产品测试"
+    ],
+    "answer": "AC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "涉及人员认证机构对人员能力进行评价的要求有哪些内容？（）",
+    "type": "multiple",
+    "options": [
+      "认证机构应对申请进行评审",
+      "认证机构应根据认证制度的要求，采用书面的、口头的、实践的、观察的或其他的方法实施能力考核",
+      "应对人员评价的考核进行策划和设计，以确保认证制度的所有要求得到客观的和系统的验证，并形成能够确认候选人能力的充分的书面证据",
+      "认证机构应采用报告程序，以确保评价（包括考核）的实施情况和结果以适当的易于理解的方式形成文件"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定信息技术评价的关键过程包括（）。",
+    "type": "multiple",
+    "options": [
+      "信息技术应用载体与工具确认",
+      "信息与数据安全风险控制",
+      "参与实施人员能力与素养保障",
+      "其他所需要的资源条件类型"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "应用信息技术开展合格评定活动时，需考虑不同类型组织、合格评定活动过程特征、应用实施场景、数据与信息安全、行业采信关注度等内容，建立支持评价流程活动的证据链系统、平台或数据中心．其中，证据链需要证实的过程特性有（）。",
+    "type": "multiple",
+    "options": [
+      "评价过程管理可靠性与追溯性",
+      "审核或评价实施全过程公正性、客观性、符合性",
+      "合格评定机构应用信息技术综合能力水平",
+      "相关人员能力水平评价"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "数据智能审核或评价是指基于大数据技术的认证审核或评价数据获取与分析和（或）通过信息化、智能化方式验证客户组织体系的（）形成审核发现的过程活动。",
+    "type": "multiple",
+    "options": [
+      "产品",
+      "过程",
+      "文件",
+      "活动"
+    ],
+    "answer": "ABD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "GB/T27024-2014《合格评定人员认证机构通用要求》将考核列为评价的一部分，即采用一种或多种诸如（）方法，对候选人的能力进行测量的机制。",
+    "type": "multiple",
+    "options": [
+      "书面的",
+      "口头的",
+      "实践的",
+      "观察的"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "对人员的考核可以是记录审查、意见反馈、面谈、（）。",
+    "type": "multiple",
+    "options": [
+      "观察",
+      "考试",
+      "见证",
+      "背调"
+    ],
+    "answer": "AB",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "以下属于同行评审要求具备的要素的是（）。",
+    "type": "multiple",
+    "options": [
+      "从团体成员中选拔的有能力的评审员",
+      "团体明确规定的成员资格准则",
+      "信息充分的评审报告以供团体决定申请组织是否适合具备成员资格"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认可方法中的现场评审阶段（包括现场见证)，实际上分为（）进行的现场见证活动。",
+    "type": "multiple",
+    "options": [
+      "跟随认可申请方的审核组（或检查组、评审组到所开展合格评定的现场",
+      "在受认可方办公室的现场评审(一般是对文件和记录等资料信息的评审)",
+      "在受认可方生产区域的现场评审(一般是对文件和记录等资料信息的评审)",
+      "跟随受认可方的陪审组到所开展合格评定的现场"
+    ],
+    "answer": "AB",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认可机构开展认可业务使用的工作文件包含了一系列的认可活动应遵循的准则、程序、规定、要求和指南，这些文件可分为哪些类别？（）",
+    "type": "multiple",
+    "options": [
+      "公开文件",
+      "认证机构的内部记录",
+      "认可机构的内部质量管理体系文件",
+      "认可机构使用的外来文件"
+    ],
+    "answer": "ACD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认可通常涉及评审组对认可技术的使用，评审组包括（）专家。",
+    "type": "multiple",
+    "options": [
+      "行业权威的",
+      "组织管理方面（如管理体系）的",
+      "该机构技术活动方面的",
+      "该机构文件管理方面的"
+    ],
+    "answer": "BC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "产品认证的评价报告一般包括（）。",
+    "type": "multiple",
+    "options": [
+      "监测机构提交的工厂检查报告",
+      "检测机构提交的产品检测报告",
+      "工厂检查员提交的产品检测报告",
+      "工厂检查员提交的工厂检查报告"
+    ],
+    "answer": "BD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "当工厂检查存在不合格时，认证机构应通知申请者采取必要的纠正措施后进行（）。",
+    "type": "multiple",
+    "options": [
+      "重新全面检查",
+      "书面确认",
+      "跟踪检查",
+      "视频确认"
+    ],
+    "answer": "BC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "在功能法中，（）属于风险控制活动。",
+    "type": "multiple",
+    "options": [
+      "复核",
+      "选取",
+      "确定",
+      "证明"
+    ],
+    "answer": "AD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "为控制合格评定风险和提高对符合性声明的置信水平，复核和证明的评审活动都不应由参与（）活动的人员实施。",
+    "type": "multiple",
+    "options": [
+      "前期所有活动",
+      "选取",
+      "确定",
+      "证明"
+    ],
+    "answer": "BC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "在2018版的GB/T19011《管理休系审核指南》中将审核风险正式列人审核原则，基于风险的方法的审核，应该从实质上影响审核（），以确保审核聚焦在那些对审核委托方来说是重要的事项，并实现审核方案目标。",
+    "type": "multiple",
+    "options": [
+      "人员",
+      "策划",
+      "实施",
+      "报告"
+    ],
+    "answer": "BCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "审核方案应对受审核方所处的（）有关的风险进行识别与控制。",
+    "type": "multiple",
+    "options": [
+      "内部环境",
+      "外部环境",
+      "地理位置",
+      "行业要求"
+    ],
+    "answer": "AB",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "受审核方对风险进行评价和控制的方法，不同领域和行业之间有差别，需要由审核员应用专业知识和审核经验判断组织对其风险的处置，包括其可以接受的（）合理性、可行性.",
+    "type": "multiple",
+    "options": [],
+    "answer": "AC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "在进行管理体系认证中发现的不符合的性质可以分为（）。",
+    "type": "multiple",
+    "options": [],
+    "answer": "AD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "应要求评定对象对不符合采取必要的补救措施，合格评定机构应要求客户在规定期限内分析原因，并说明为消除不符合已采取或拟采取的具体（）。",
+    "type": "multiple",
+    "options": [
+      "纠正",
+      "纠正措施",
+      "预防",
+      "预防措施"
+    ],
+    "answer": "AB",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定实施方，例如认证机构，应验证纠正和纠正措施的有效性并审查评定对象提交的（），以确定其是否可被接受。",
+    "type": "multiple",
+    "options": [
+      "所确定的原因",
+      "纠正",
+      "纠正措施",
+      "预防措施"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "监督活动应包括对获证客户产品、过程、服务、管理体系满足认证标准规定要求情况的现场审核．监督活动还可以包括（），",
+    "type": "multiple",
+    "options": [
+      "认证机构就认证的有关方面询问获证客户",
+      "审查获证客户对其运作的说明(如宣传材料、网页)",
+      "要求获证客户提供文件化信息(纸质或电子介质）",
+      "其他监视获证客户绩效的方法"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "以下分析技术属于常用的合格评定技术的是（）。",
+    "type": "multiple",
+    "options": [
+      "测量分析",
+      "过程能力分析",
+      "回归分析",
+      "可靠性分析"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "审核方案是每次审核的总体安排，审核计划是每次审核的具体安排。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "审核可以是内部(第一方和第二方)审核，或外部(第三方)审核，也可以是多体系审核或联合审核．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "合格评定活动可分为“第一方”“第二方”或“第三方”的活动。通常，每种合格评定活动都存在三种情况．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "不同的合格评定选取活动在数量和复杂程度上有很大差别，在某些情况下，可能几乎不需要进行选取活动。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "选取是认证活动的第一步，属于认证前期策划活动，涉及认证申请的评审活动和(或)认证策划与安排，是对一个特定的认证项目按要求策划相应的认证制度、认证方案或审核方案(包括审核计划等)，是合格评定活动中非常重要的环节．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "合格评定的每个分领域(如检测、检查、认证、认可)所特有的确定活动都有统一的定义术语。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "在确定阶段收集与合格评定准则及目标有关的证据，评价证据与准则的符合性，做出客观、科学、正确的评价意见，是合格评定确定阶段的核心工作．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "合格评定机构做复核与决定的人，应该是该机构正式聘用的人员，且必须是参与过本次选取与确定的人。（）核查阶段。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "证明是复核后做出的决定。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "复核与证明功能的所有输出用“经证实满足规定要求”来表示。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "应该选择哪些合格评定技术和方法取决于所规定的合格评定目标、范围、准则以及持续的时间和地点。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "感官检验，就是通过人体的感觉器官对产品质量进行的评定。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "校准虽然是检测的必要输入，但不是合格评定技术，它归属计量领域。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "审核证据只能是定量的，不能是定性的。（）并按照一个以上标准接受审核，称作一体化审核。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "对客户组织分场所的信息化审核可视为远程审核．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "利用网络信息技术的远程审核可以实现有人的互动审核或无人互动审核。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "参加同行评审的机构不可以是相互竞争的机构。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "认可机构开展认可业务使用的工作文件包含了一系列的认可活动应遵循的准则、程序、规定、要求和指南，其中』系列属于机构规则类文件。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "对于检测实验室，评审组只能有进行测量和检测一位专家．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "当用于认证的标准或其他规范性文件引用了其他标准或规范性文件时，那些被引用的文件必须包括在正式的认证文件中。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "对于第一方合格评定(例如内部审核)，如果是面临的较低的风险，可以使用同一部门的另一个人进行评审；对于中等风险，可以使用组织中其他部门的人员进行评审；对于较高风险，应该由另外的独立组织进行评审。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "符合性声明书必须是纸质的，不可以采用其他类型的文件，例如影像或数字媒介．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "符合性证书可用来表明认证对象符合综合性产品标准或具体特性标准，涉及某一标准的全部要求。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "我国强制性产品认证的3C标志、有机产品认证标志、某认证机构的自愿性产品认证标志、某机构的某管理体系认证标志等均应加贴在相应的已取得符合性标志的产品上。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "获得GB/T19001质量管理体系认证的组织不得将质量管理体系认证标志加贴到其产品上，以免被误认为其产品已获得认证。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "如果一个产品只有某些元器件带符合性标志，该标志可以贴在设备的外观显眼位置。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "为了满足保持证明阶段产生的现行声明有效性的需要，通常需要策划监督活动。基于上述目的而进行的每次重复监督活动中，通常没有必要完全重复初始评审．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "只要收集数据就应考虑测量的不确定度。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "过程能力分析适用于评价过程的任一部分的能力。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第三章 合格评定技术",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "服务认证也是合格评定功能法各阶段活动的应用，其认证模式一定要考虑（）。",
+    "type": "single",
+    "options": [
+      "服务体验",
+      "服务抽查",
+      "服务评估",
+      "服务总结"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "对认证结果的具有公信力的证明，能够有效解决市场交易中的信息（）问题，促进双边或多边贸易。",
+    "type": "single",
+    "options": [
+      "适用性",
+      "安全性",
+      "完整性",
+      "不对称"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认证机构的管理方针应体现认证机构的战略方向和经营理念，符合认证活动的关键特性和价值体现，包含（）的内涵。",
+    "type": "single",
+    "options": [
+      "客观、公正、权威、严谨",
+      "客观、公正、规范、服务",
+      "科学、公正、严谨、服务",
+      "科学、公正、规范、效率"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "由顾客或其他利益方进行的验收评价，是（）合格评定。",
+    "type": "single",
+    "options": [
+      "第一方",
+      "第二方",
+      "第三方",
+      "以上都是"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "下列（）不是必须的产品认证监督评价方式。",
+    "type": "single",
+    "options": [
+      "文件审查",
+      "产品检验",
+      "顾客满意度测评",
+      "产品生产过程审核"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "产品认证申请评审的重要内容之一是（）。",
+    "type": "single",
+    "options": [
+      "确定认证证书的范围",
+      "确定工厂检查的重点",
+      "消除申请方和认证机构之间分歧",
+      "配备评价资源"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认证机构对认证人员管理包括（）。",
+    "type": "single",
+    "options": [
+      "能力准则的确定",
+      "能力评价",
+      "人员使用过程管理",
+      "以上都是"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "管理体系审核方案的建立和后续调整要考虑受审核组织的规模，其管理体系、产品和过程的范围与复杂程度、管理体系有效性水平和以前审核的结果，即对具体的认证项目而言具有（），",
+    "type": "single",
+    "options": [
+      "符合性",
+      "有效性",
+      "充分性",
+      "针对性"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "建立产品认证方案应基于（）的思维，既确保认证有效性及产品质量，也要评估认证成本状况，确保认证资源和客户对产品认证的接受，促进产品认证制度的发展。",
+    "type": "single",
+    "options": [
+      "有效性管理",
+      "效率管理",
+      "风险管理",
+      "经营管理"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "以下（）情况会对公正性带来威胁。",
+    "type": "single",
+    "options": [
+      "自身利益",
+      "自我审核",
+      "过于熟识",
+      "三者都是"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "机构（）应对公正性做出承诺。",
+    "type": "single",
+    "options": [
+      "质量代表",
+      "工作人员",
+      "最高管理者",
+      "法人"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "机构（）向同一客户就同一合格评定服务，同时又给予设计或咨询服务，因为这种做法对公正性构成了不可接受的威胁。",
+    "type": "single",
+    "options": [
+      "不应",
+      "应该",
+      "可以",
+      "必须质疑，合格评定机构应予以（）。",
+      "拒绝",
+      "回应",
+      "调查",
+      "评审"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "做好投诉和申诉处理工作，不能达到的目的是（）。",
+    "type": "single",
+    "options": [
+      "可以纠正和弥补机构及其顾客的错误、疏忽或不合理行为",
+      "能够保护机构及其顾客和其他合格评定使用者免受进一步的损失",
+      "可增强社会公众对合格评定活动的信心和信任",
+      "可以维护相关司法机关形象"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "GB/T27001建议把客观性理解为利益冲突不存在或已解决，从而不会对机构的活动产生负面影响。从标准第四章关于公正性背景的介绍中，我们已经了解到，利益冲突是影响客观性的主要原因，而且是可以被识别和（）的因素。",
+    "type": "single",
+    "options": [
+      "均衡",
+      "观察",
+      "管理",
+      "报告"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认证结果的复核和决定应由未参与评价过程的人员进行，其目的主要是保证（）。",
+    "type": "single",
+    "options": [
+      "权威性",
+      "公正性",
+      "科学性",
+      "保密性"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "管理体系是指组织（多为企业，也可以是事业单位、政府、社团等）的管理系统，由为实现组织特定管理（）的管理活动组成。",
+    "type": "single",
+    "options": [
+      "方针",
+      "目标",
+      "方针和目标",
+      "绩效"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "产品认证是依据产品标准和与产品相关的技术要求，由（）确认并颁发产品认证证书和标志，以证明某一（类）产品符合相应标准和相关技术要求的活动。",
+    "type": "single",
+    "options": [
+      "组织内部",
+      "供方",
+      "第三方机构",
+      "以上都不对"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "服务认证是认证机构依据一定的规则证明（）符合相关服务标准要求的合格评定活动，是市场经济条件下为适应我国宏观经济管理需要设立的一项新的认证制度，是继产品认证和管理体系认证成熟发展之后为服务行业开展认证的一种新形式.",
+    "type": "single",
+    "options": [
+      "产品",
+      "服务",
+      "过程",
+      "人员"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "人员认证是对从事特定工作的（）进行评估并确认符合人员能力要求的证明。",
+    "type": "single",
+    "options": [
+      "人员意识",
+      "人员素质",
+      "人员培训",
+      "人员能力"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "产品认证流程的步骤包括1.产品认证申请、2认证申请评审、3.认证评价、4.复核、5.（）、6.签发认证文件、7.获证产品名录和8.监督。",
+    "type": "single",
+    "options": [
+      "认证决定",
+      "认证通过",
+      "认证结束",
+      "认证报告"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "管理体系认证的流程的内容包括1.认证前的活动、2.策划审核、3.初次认证、4.实施审核、5.认证决定、6.（），",
+    "type": "single",
+    "options": [
+      "监督审核",
+      "再认证",
+      "保持认证",
+      "特殊审核息和证据进行分析，汇总、评审审核发现，并对照审核目标形成一致的（）。",
+      "审核发现",
+      "审核结论",
+      "审核证据",
+      "审核报告"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "在认证到期后，如果认证机构能够在6个月内完成未尽的再认证活动，则可以恢复认证，否则应至少进行一次（）才能恢复认证。",
+    "type": "single",
+    "options": [
+      "第一阶段审核",
+      "第二阶段审核",
+      "监督审核",
+      "特殊审核"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "如果获证组织在认证范围的某些部分持续地或严重地不满足认证要求，认证机构应缩小其认证范围，以排除不满足要求的部分。认证范围的缩小应与（）的要求一致.",
+    "type": "single",
+    "options": [
+      "认证机构与获证组织协商",
+      "认证机构确定",
+      "获证组织实际生产的",
+      "认证标准"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "服务认证过程是通过采用合格评定功能法的各阶段活动，参照ISO/IEC17065和ISO/IEC17067，结合服务业态与体验，针对各种服务接触方式与通用的服务特性：功能性、安全性、时间性、舒适性、经济性和生态性，运用顾客满意度卡诺模型构建特定服务的可测量关键特性指标，以（）为主的认证模式开展的认证评价活动。",
+    "type": "single",
+    "options": [
+      "服务水平",
+      "服务体验",
+      "服务环境",
+      "服务等级"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "服务认证宜进行（）评价。",
+    "type": "single",
+    "options": [
+      "定性",
+      "定量",
+      "定性或定量",
+      "以上均对"
+    ],
+    "answer": "",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "GB/T27067-2006中“产品认证方案”定义为：与适用相同的规定要求、具体规则与程序的特定产品相关的（）。",
+    "type": "single",
+    "options": [
+      "产品认证制度",
+      "产品标准",
+      "国家标准",
+      "法律法规"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "管理体系认证方案可以理解为：与适用相同的规定要求、具体规则与程序的特定管理体系相关的（）。",
+    "type": "single",
+    "options": [
+      "管理体系认证制度",
+      "管理标准",
+      "国家标准",
+      "法律法规"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "管理体系认证过程主要的评价过程是（）。",
+    "type": "single",
+    "options": [
+      "检查",
+      "校准",
+      "审核",
+      "检测"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "目前，管理体系认证证书的有效期为（）。",
+    "type": "single",
+    "options": [
+      "一年",
+      "三年",
+      "五年",
+      "视情况而定"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "随着现场审核结束和审核报告及相关审核信息的提交，审核过程结束，认证过程进入（）和认证决定阶段。",
+    "type": "single",
+    "options": [
+      "复核",
+      "监督",
+      "选取",
+      "确定"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "监督审核的审核对象可以只是管理体系的一部分，对管理体系有效性影响重大的部分监督审核必查，审核工作量也少于初次审核，一般是初次审核工作量的（）。",
+    "type": "single",
+    "options": [
+      "一半",
+      "三分之二",
+      "三分之一",
+      "四分之一"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "在一个认证周期内的认证有效期届满时，认证机构应策划并实施（）审核。",
+    "type": "single",
+    "options": [
+      "监督",
+      "特殊",
+      "再认证",
+      "首次认证"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "再认证审核工作量也少于初次审核，一般是初次审核工作量的（）。",
+    "type": "single",
+    "options": [
+      "一半",
+      "三分之二",
+      "三分之一",
+      "四分之一"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "服务认证方案是为开展（）认证而策划的认证活动和安排的描述，或对特定服务认证而策划的认证活动和安排的专项描述。",
+    "type": "single",
+    "options": [
+      "服务",
+      "管理体系",
+      "过程",
+      "服务人员"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "服务能力确认或验证是一种既可以作为服务特性检测测评补充的认证模式也可以作为强化服务管理审核的认证模式，这种模式可用于（）对象。",
+    "type": "single",
+    "options": [
+      "定性",
+      "定量",
+      "定性或定量",
+      "以上都不对"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认证机构对机构自身实施的模拟合格评定称之为（）。",
+    "type": "single",
+    "options": [
+      "第一方合格评定活动",
+      "第二方合格评定活动",
+      "第三方合格评定活动",
+      "合格评定自测"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "以下对能力准则的描述不正确的是（）。",
+    "type": "single",
+    "options": [
+      "能力准则应是定性的和定量的",
+      "应确定每一个技术领域的能力准则",
+      "能力准则应形成文件",
+      "能力准则因人而异"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "产品认证申请及相关信息必须包括（），",
+    "type": "multiple",
+    "options": [
+      "拟认证的产品",
+      "产品适用标准",
+      "产品生产场所信息",
+      "产品的顾客信息"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认证是（）的评价活动，可以借助认证推动组织提高管理水平，通过持续改进，不断改善产品和服务质量。",
+    "type": "multiple",
+    "options": [
+      "客观",
+      "专业",
+      "公正",
+      "科学"
+    ],
+    "answer": "ABD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "产品认证的评价活动包括（）。",
+    "type": "multiple",
+    "options": [
+      "文件审查",
+      "顾客访问",
+      "产品取样检验",
+      "质量管理体系审核"
+    ],
+    "answer": "ACD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认证可以提高政府管理经济社会的（），",
+    "type": "multiple",
+    "options": [
+      "权威性",
+      "能力",
+      "效率",
+      "科学性"
+    ],
+    "answer": "BC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "《中华人民共和国认证认可条例》中“认证”的定义是：由认证机构证明（）符合相关技术规范、相关技术规范的强制性要求或者标准的合格评定活动。",
+    "type": "multiple",
+    "options": [
+      "程序",
+      "产品",
+      "服务",
+      "管理体系"
+    ],
+    "answer": "BCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "管理原则是认证机构的能力管理及运作绩效的指导和基础，特别在出现未预料到的情况时，这些原则应作为认证机构决策的指南。具体有（）。",
+    "type": "multiple",
+    "options": [
+      "公正性",
+      "公开性",
+      "专业性",
+      "保密性"
+    ],
+    "answer": "",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "管理体系审核活动的特点是（）的评价。",
+    "type": "multiple",
+    "options": [
+      "权威",
+      "系统",
+      "独立",
+      "形成文件"
+    ],
+    "answer": "BCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认证决定包括认证的（）。",
+    "type": "multiple",
+    "options": [
+      "授予",
+      "暂停",
+      "撤销",
+      "拒绝"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认证按照认证对象划分为（）。",
+    "type": "multiple",
+    "options": [
+      "人员认证",
+      "服务认证",
+      "自愿性认证",
+      "强制性认证"
+    ],
+    "answer": "AB",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认证机构内部设有三层次改进机制，通过（），评估自身管理，运用纠正措施流程管理，不断进步。",
+    "type": "multiple",
+    "options": [
+      "管理例会",
+      "日常工作质量监督",
+      "内部审核",
+      "管理评审"
+    ],
+    "answer": "BCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认证是由（）的第三方所实施的合格评定活动，具有公平、公开、公正的特点。",
+    "type": "multiple",
+    "options": [
+      "政府授权",
+      "经认可",
+      "独立",
+      "公正"
+    ],
+    "answer": "BCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认证文件应明确表达或能够辨识（）等信息。",
+    "type": "multiple",
+    "options": [
+      "认证范围",
+      "获证组织名称",
+      "获证日期和终止日期",
+      "认证机构名称和地址"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "ISO/IEC17000《符合性评定-词汇和通用原则》(2004)对认证进行了最新的定义，即认证为有关（）的第三方证明。",
+    "type": "multiple",
+    "options": [
+      "产品",
+      "过程",
+      "体系",
+      "人员42中》中（）。",
+      "产品",
+      "管理体系",
+      "服务",
+      "人员"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "以下对认证本质的内容，理解正确的是（）。",
+    "type": "multiple",
+    "options": [
+      "认证是第三方机构对组织的审核",
+      "认证是一种依据法律法规、标准和技术规范对产品、服务、管理体系是否满足要求所进行的合格评定活动",
+      "认证是一种由独立、公正、权威的第三方所实施的合格评定活动）"
+    ],
+    "answer": "BCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认证就是要通过具有独立性、专业性、权威性的第三方机构所进行的（），保证认证对象（产品、服务和管理体系等）符合规定的要求(法律法规、标准和技术规范），沟通信息，传递信任。",
+    "type": "multiple",
+    "options": [
+      "体系审核",
+      "符合性评定",
+      "测量或计量",
+      "公示性的证明"
+    ],
+    "answer": "BD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认证活动必须（），以确保认证结果的有效。",
+    "type": "multiple",
+    "options": [
+      "公开",
+      "公正",
+      "公平",
+      "透明"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "按照法规对认证是否强制的规定，认证划分为（）认证。",
+    "type": "multiple",
+    "options": [
+      "自愿性",
+      "强制性",
+      "产品",
+      "管理体系"
+    ],
+    "answer": "AB",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "过程认证是对影响过程满足要求的（）是否有能力实现过程期望要求的认证。",
+    "type": "multiple",
+    "options": [
+      "人员",
+      "因素",
+      "相互作用",
+      "设备"
+    ],
+    "answer": "BC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "管理体系认证是认证机构依据（）对组织的管理体系进行的评价。",
+    "type": "multiple",
+    "options": [
+      "公开颁布的法律法规",
+      "管理标准和规范",
+      "机构的相关要求",
+      "组织自身管理文件"
+    ],
+    "answer": "ABD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "自愿性认证，又称非法规性认证或商业性认证，是指组织为了提高自已的管理水平、产品质量、服务质量，或是为了表明自己的（）有保证，或是为了证明自已满足利益相关方的要求，而自愿申请的认证。",
+    "type": "multiple",
+    "options": [
+      "产品",
+      "服务",
+      "管理体系",
+      "人员"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "强制性认证，又称法规性认证，是政府主管部门为了（）等目的，对相关产品强制性实施的产品认证制度，目的是评价相关产品符合国家规定的技术要求并给予法定证明的活动。",
+    "type": "multiple",
+    "options": [
+      "保护广大消费者人身安全和健康",
+      "保护环境",
+      "保护国家安全",
+      "保护组织产品的知识产权43"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "服务认证作为新近发展起来的认证产品，按照评价的服务特性区分，可以分为（）。",
+    "type": "multiple",
+    "options": [
+      "服务人员认证",
+      "服务质量认证",
+      "服务安全认证",
+      "服务设施认证"
+    ],
+    "answer": "BC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认证决定包括（）等。",
+    "type": "multiple",
+    "options": [
+      "授予或拒绝认证",
+      "扩大或缩小认证范围",
+      "暂停或恢复认证",
+      "撤销认证或更新认证"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "以下属于特殊审核的是（）。",
+    "type": "multiple",
+    "options": [
+      "扩大认证范围审核",
+      "远程审核",
+      "提前较短时间通知的审核",
+      "审核组只有一个审核员的审核"
+    ],
+    "answer": "AC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "以下哪项内容，可以作为认证机构暂停获证组织认证资格的条件？（）",
+    "type": "multiple",
+    "options": [
+      "获证组织的管理体系持续地或严重地不满足认证要求",
+      "获证组织管理体系有效性存在明显不足",
+      "获证组织不按要求接受监督或再认证审核",
+      "获证组织主动请求暂停"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "服务认证准则通常由特定服务标准与特定服务管理标准组成，遵循服务四项基本特征通常是（）。",
+    "type": "multiple",
+    "options": [
+      "无形性",
+      "同时性",
+      "异质性",
+      "储存性"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "服务认证制度基于认证模式，它由一种或多种认证模式组成。认证制度的设计应考虑一个完整的认证周期，包括（）的需求。",
+    "type": "multiple",
+    "options": [
+      "初次认证",
+      "获证组织临时性提出",
+      "再认证",
+      "持续监督评价活动施第三方产品合格评定的管理。",
+      "规则",
+      "程序",
+      "标准",
+      "文件"
+    ],
+    "answer": "ACD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "产品认证方案的实施包括哪几个功能阶段？（）",
+    "type": "multiple",
+    "options": [
+      "选取",
+      "确定",
+      "复核与证明",
+      "监督"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "在一个认证周期的审核方案中应规定通过（）评价活动的安排。",
+    "type": "multiple",
+    "options": [],
+    "answer": "ABD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "服务认证是运用合格评定技术对服务提供者的（）是否达到相关要求提供的有关的第三方证明。",
+    "type": "multiple",
+    "options": [
+      "产品",
+      "服务",
+      "管理",
+      "环境44"
+    ],
+    "answer": "BC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "依据认证机构开展的认证业务类型，可以把认证机构分为（）。",
+    "type": "multiple",
+    "options": [
+      "产品认证机构",
+      "管理体系认证机构",
+      "服务认证机构",
+      "特种职业人员注册或认证机构"
+    ],
+    "answer": "",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "为保证认证结果的公正性，复核和认证决定不能由一个人完成。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "认证机构保留认证决定的权力并对认证决定结果负责。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "对企业以外的组织，如政府机构、事业单位、政党团体，也可以借助第三方认证评价管理水平，发现薄弱，持续改进。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "管理体系审核方案针对具体的认证项目进行策划，对整个认证周期的审核活动进行安排。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "产品、服务、管理体系认证的认证对象及认证制度不同，但认证标志的使用要求是相同的。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "服务特性测评是服务认证重要的评价内容．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "认证机构具备认可的业务范围时，不能拒绝申请方的认证申请。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "认证机构出具的第三方证明(可能是书面证书，或者是符合性标志)，具有保密性、社会性、规范性．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "产品、服务、管理体系认证的认证对象及认证制度不同，但认证标志的使用要求是相同的．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "目前我国认证认可协会(CCAA)开展的审核员注册属于人员认证活动．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "第二阶段审核的目的是评价受审核组织管理体系的总体符合性、实施情况及有效性。所以第二阶段审核必须在受审核组织的现场进行．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "认证决定人员或委员会可以是实施审核的人员。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "通常，国家主管部门建立产品认证制度，认证机构制定针对具体产品类别的产品认证方案．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "环境管理体系认证、职业健康安全管理体系、食品安全管理体系、食品生产企业危害分析与关键控制点(HACCP)管理体系、信息安全管理体系、能源管理体系、供应链管理体系、知识产权管理体系认证和评价，可以遵循相同的评价原则，应用的基本规则、程序，方法大体上相近。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "服务能力确认或验证是一种既可以作为服务特性检测测评补充的认证模式也可以作为强化服务管理审核的认证模式，这种模式可用于定性对象，也可用于定量对象。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "顾客调查(功能感知)是一种针对服务体验者就该项服务功能特性满足规定要求的程度的调查，适用时，可采集顾客满意度调查的相关信息和数据。顾客调查认证模式类似于顾客满意度调查．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "政府性质的认证机构因其政府地位可以被视为法律实体。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "认证机构的认证业务流程一般如下：认证申请一申请评审一认证方案一评定准备一评定实施一评定结果复核一认证决定一认证许可．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第四章 合格评定——认证",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "在合格评定活动中，检验有时也称为（）。",
+    "type": "single",
+    "options": [
+      "验证",
+      "检查",
+      "审查",
+      "B或C"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "实验室应确保（）条件满足检验检测的要求（）。",
+    "type": "single",
+    "options": [
+      "设施",
+      "环境",
+      "方法",
+      "A+B"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "用于检测的设备在使用前应进行（）。",
+    "type": "single",
+    "options": [
+      "验收",
+      "核查",
+      "校准",
+      "B+C"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检测是按照程序确定合格评定对象的（）特性的活动。",
+    "type": "single",
+    "options": [
+      "一个",
+      "指定",
+      "多个",
+      "A或C"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检验检测在（）过程中扮演了十分重要的角色（）。",
+    "type": "single",
+    "options": [
+      "合格评定",
+      "认证",
+      "产品认证",
+      "管理体系认证"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "实验室应具备（）环境条件。",
+    "type": "single",
+    "options": [
+      "监测",
+      "控制",
+      "记录",
+      "以上都有"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "实验室应确保设备处于实验室的（）控制之下。",
+    "type": "single",
+    "options": [
+      "永久",
+      "适当时期",
+      "短期",
+      "长期"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "对送交投诉人或申诉人的决定，应由（）做出，或者对其审查和批准。",
+    "type": "single",
+    "options": [
+      "与申诉或投诉所涉及的合格评定活动有关的人员",
+      "与申诉或投诉所涉及的合格评定活动无关的人员",
+      "了解申诉或投诉的人员",
+      "了解申诉或投诉程序的人员"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "只要可能，机构应将投诉和申诉处理过程的结果（）通知给投诉人或申诉人。",
+    "type": "single",
+    "options": [
+      "正式",
+      "邮件",
+      "电话",
+      "传真"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "（）是建立方针和目标并实现这些目标的体系。",
+    "type": "single",
+    "options": [
+      "质量管理体系",
+      "环境管理体系",
+      "管理体系",
+      "职业健康安全管理体系"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检测设备的管理主要有对设备的（）。",
+    "type": "single",
+    "options": [
+      "正确选择与装备",
+      "使用",
+      "维护",
+      "以上都是"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检验是对产品、过程、服务或安装的（），51",
+    "type": "single",
+    "options": [
+      "审查",
+      "检测",
+      "试验",
+      "审核"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检验检测机构是对从事（）活动机构的总称。",
+    "type": "single",
+    "options": [
+      "检验、试验",
+      "检查",
+      "检验、检测",
+      "以上都有"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检测是按照（）确定合格评定对象的一个或多个特性，进行处理或提供服务所组成的技术操作。",
+    "type": "single",
+    "options": [
+      "标准",
+      "程序",
+      "法律法规",
+      "准则"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检验检测机构是依法成立，依据相关标准或者技术规范，利用（），对产品或者法律法规规定的特定对象进行检验检测的专业技术组织。",
+    "type": "single",
+    "options": [
+      "仪器设备",
+      "环境设施等技术条件",
+      "专业技能",
+      "A+B+C"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检查是指审查产品设计、产品、过程或安装并确定其与（）的符合性，或根据专业判断确定其与（）的符合性活动。",
+    "type": "single",
+    "options": [
+      "特定要求/通用要求",
+      "通用要求/特定要求",
+      "法律法规/标准要求",
+      "标准要求/法律法规"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "确认是通过（）并提供客观证据，以证实某一特定预期用途的特定要求得到满足。",
+    "type": "single",
+    "options": [
+      "检验",
+      "检查",
+      "检测",
+      "验证"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定机构应对非标准方法、实验室设计(制定)的方法、超出其预期范围使用的标准方法、扩充和修改过的标准方法进行（），以证实该方法适用于预期的用途。",
+    "type": "single",
+    "options": [
+      "检验",
+      "检查",
+      "检测",
+      "确认"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "中国合格评定国家认可委员会(CNAS)等同采用（）制定了CNAS-CL01：2018《检测和校准实验室能力认可准则》，并根据不同专业领域特点，制定了一系列的特殊领域的应用说明，对《准则》的通用要求进行必要的补充和解释。",
+    "type": "single",
+    "options": [
+      "ISO/IEC17034",
+      "ISO/IEC17025",
+      "ISO/IEC17021",
+      "ISO/IEC17020"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "实验室管理体系中，影响其检验检测工作质量的诸多因素中，（）是最重要的因索。",
+    "type": "single",
+    "options": [
+      "人员",
+      "检测设备",
+      "检测设施和环境条件",
+      "检测方法"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "实验室应使用长期雇佣人员或签约人员并确保所有从事与（）工作有关的人员具备相应的资格和能力且受到监督。",
+    "type": "single",
+    "options": [
+      "检验",
+      "检测",
+      "校准",
+      "检定"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "在CNAS-CL14《实验室能力认可准则在无损检测领域的应用说明》中明确规定，无损用有关标准和根据具体要求应用合适的标准、整理分析无损检测数据和结果、保持工作记录和编制常规报告的经验和能力。",
+    "type": "single",
+    "options": [
+      "III级",
+      "I级",
+      "I级",
+      "以上均不对"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检测设备是实现（）的技术手段，是测量仪器、软件、测量标准、标准物质、参考数据、试剂、消耗品或辅助装置等的总称。",
+    "type": "single",
+    "options": [
+      "检验",
+      "检测",
+      "校准",
+      "检定"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "用于检测的设备在投入使用或重新投入使用前应进行核查（）校准。",
+    "type": "single",
+    "options": [
+      "和",
+      "或",
+      "和/或",
+      "以上都不对"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检测设备的期间核查不是再校准，校准主要是解决设备示值（）的问题，而期间核查主要是检查设备校准状态（）的问题。“，/，“默，／，，/，",
+    "type": "single",
+    "options": [
+      "以上都不对"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "实验室接受样品时，应对其（）进行检查，应记录异常情况或偏离。",
+    "type": "single",
+    "options": [
+      "外观",
+      "适用性",
+      "包装物",
+      "完整性"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "通常测量结果的好坏用测量误差来衡量，但是测量误差只能表现测量的短期质量。测量过程是否持续受控，测量结果是否保持稳定一致，测量能力是否符合生产盈利的要求，就需要用（）来衡量。",
+    "type": "single",
+    "options": [
+      "测量准确度",
+      "测量不准确度",
+      "测量确定度",
+      "测量不确定度"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "为了确保检测结果满足要求，实验室应采取相关的作业技术和活动，监视（）过程并排除每个质量环节可能导致不合格、不满意的因素。",
+    "type": "single",
+    "options": [
+      "校准",
+      "检测",
+      "检定",
+      "检验",
+      "适用的结果",
+      "满足或不满足的规范、标准或其中的部分",
+      "应用的判定规则（除非规范或标准中已包含）",
+      "以上都对"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "对不符合工作进行的严重性评价表明不符合工作可能再度发生，或对实验室的运作与其管理体系的符合性产生怀疑时，实验室应采取（）。",
+    "type": "single",
+    "options": [
+      "预防",
+      "纠正措施",
+      "纠正",
+      "暂停相关业务"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检验机构或称检查机构是代表（）实施评审，目的是向上述机构提供被检项目对法规、标准、规范、检验方案或合同的符合性信息。",
+    "type": "single",
+    "options": [
+      "私人客户",
+      "其母体组织",
+      "官方机构",
+      "以上都对"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "中国合格评定认可委员会(CNAS)等同采用（），形成CNAS对检验机构的认可准则，CNAS-CI01：2012《检验机构能力认可准则》，规定了检验机构能力的通用认可要求。",
+    "type": "single",
+    "options": [
+      "ISO/IEC17020",
+      "ISO/IEC17034",
+      "ISO/IEC17025",
+      "ISO/IEC17021"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检验机构应确保被检验样品和项目标识的（），以避免任何可能的混淆。",
+    "type": "single",
+    "options": [
+      "可追溯性",
+      "唯一性",
+      "可辨识性",
+      "以上都不对"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检验机构应有足够的专职人员，这些人员应具备正常实施检验职能所需的（）。",
+    "type": "single",
+    "options": [
+      "理论知识",
+      "专业技能",
+      "经验",
+      "方法"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检验机构应获得足够的、适用的设施和设备，以适应与其检验服务相关的一切活动，并确保这些设施和设备的持续（），以满足拟使用的要求。",
+    "type": "single",
+    "options": [
+      "有效性",
+      "符合性",
+      "适宜性",
+      "可用性"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检验机构应根据所实施的（)活动，使用要求中规定的检验方法和程序。没有规定方法和程序时，检验机构应开发特定的检验方法和程序。",
+    "type": "single",
+    "options": [
+      "检测",
+      "检查",
+      "试验",
+      "检验"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检验机构应保持一个适应其特定环境和满足（）要求的记录体系，记录应包括充分的信息以对检验活动进行正确评价和追溯。",
+    "type": "single",
+    "options": [
+      "法规",
+      "法律",
+      "准则",
+      "程序"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检验机构完成的工作应体现在检验报告和(或)检查证书中。检验报告和(或)检查证书应包含所有（）。",
+    "type": "single",
+    "options": [],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "分包某些特殊检验业务时，应配备具有资格和经验的人员对（）进行独立评审。",
+    "type": "single",
+    "options": [],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检验机构应建立并保持能持续满足管理方式A或管理方式B要求之一的管理体系。其中管理方式B是指一个检验机构已经按照（）要求建立并保持管理体系，且有能力支持并证实其满足本准则的要求，则符合管理体系条款的要求。",
+    "type": "single",
+    "options": [
+      "ISO/IEC17020",
+      "GB/T19001",
+      "ISO/IEC17025",
+      "GB/T19011"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检验检测机构资质（）是我国检验检测市场准人和提供检验检测服务的一项基本许可制度，对于依法规范检验检测活动、保证检验检测机构的技术和管理能力、促进检验检测行业规范有序发展发挥着制度性保障作用。",
+    "type": "single",
+    "options": [
+      "审批",
+      "许可",
+      "认定",
+      "认可"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "资质认定评审，是指国家市场监管总局认证认可监督管理委员会和省级监督部门依据（）的有关规定，自行或者委托专业技术评价机构，组织评审人员，对检验检测机构的基本条件和技术能力是否符合《检验检测机构资质认定评审准则》和评审补充要求所进行的审查和考核。",
+    "type": "single",
+    "options": [
+      "中华人民共和国认证认可条例》",
+      "中华人民共和国行政许可法》",
+      "检查机构认可准则》",
+      "检测和校准实验室能力认可准则》54"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "在中华人民共和国境内，检验检测机构的资质认定评审应遵守《检验检测机构资质认定评审准则》．该准则包含了（）大要素、（）个条款，主要涉及检验检测机构在组织、人员、设施和环境条件、设备和量值溯源、结果报告等方面的要求。",
+    "type": "single",
+    "options": [
+      "5/50",
+      "6/60",
+      "5/60",
+      "6/50）明分包情况，",
+      "委托人",
+      "分包机构",
+      "总包机构负责人",
+      "市场监管部门"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检验检测机构的管理评审是（）定期系统地对管理体系的适宜性、充分性、有效性进行评价，以确保其符合质量方针和质量目标。",
+    "type": "single",
+    "options": [],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检验检测机构建立检验检测报告或证书的档案，应将每一次检验检测的合同(委托书)、检验检测原始记录、检验检测报告或证书等一并归档。档案的保管期限应不少于（）年。",
+    "type": "single",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "偏离指（）的等条件下的书面许可。检验检测机构应建立允许偏离方法的文件规定。不应将非标准方法作为方法偏离处理，",
+    "type": "single",
+    "options": [
+      "一定的允许范围",
+      "一定的数量",
+      "一定的时间段",
+      "以上都对"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "（）按照国家有关法律法规、标准或者技术规范，针对不同行业和领域(如公安刑侦和司法鉴定）的特殊性，制定和发布资质认定评审补充要求。",
+    "type": "single",
+    "options": [
+      "国家认监委",
+      "认证认可协会",
+      "市场监督管理局",
+      "中国质量协会"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "ISO/IEC17020对检验机构的管理方式A包括（）。",
+    "type": "multiple",
+    "options": [
+      "文件管理",
+      "内部审核",
+      "管理评审",
+      "纠正措施"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "实验室对内采取的质量监控技术方法有（）。",
+    "type": "multiple",
+    "options": [
+      "实验室内比对",
+      "使用标准物质或质量控制物质",
+      "测量和检测设备的功能核查",
+      "使用相同或不同方法重复检测"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "实验室的检测工作包括包括（）。",
+    "type": "multiple",
+    "options": [
+      "样品的抽样、处理、运输",
+      "样品的储存和准备",
+      "测量不确定度的评定",
+      "使用统计技术进行数据分析"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检验机构可以代表（）实施评审。",
+    "type": "multiple",
+    "options": [
+      "自身的方针或战略要求",
+      "其母体组织",
+      "私人客户",
+      "官方机构"
+    ],
+    "answer": "BCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "ISO/IEC17020根据检验机构的独立性，将检验机构分为（）。",
+    "type": "multiple",
+    "options": [
+      "A类",
+      "B类",
+      "C类",
+      "D类"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检测的记录可以是（），",
+    "type": "multiple",
+    "options": [
+      "导出数据",
+      "原始观察",
+      "校准记录",
+      "检测报告的副本"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "在实施检验的活动的管理中经常使用（）概念。",
+    "type": "multiple",
+    "options": [
+      "检验方法",
+      "检验标准",
+      "检验方案",
+      "检验制度"
+    ],
+    "answer": "CD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "实验室可以是从事（）活动的机构。",
+    "type": "multiple",
+    "options": [
+      "抽样",
+      "检查",
+      "检测",
+      "校准"
+    ],
+    "answer": "ACD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检测报告内容应包括（）的信息。",
+    "type": "multiple",
+    "options": [
+      "客户要求的信息",
+      "说明检测所必须的信息",
+      "所用方法要求",
+      "检测的注意事项"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检验是对（）的审查，或对其设计的审查，并确定其与特定要求的符合性，或在专业判断的基础上确定其与通用要求的符合性。",
+    "type": "multiple",
+    "options": [
+      "产品",
+      "过程",
+      "服务",
+      "安装"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "在合格评定活动中，检验有时也称为（）。",
+    "type": "multiple",
+    "options": [
+      "检查",
+      "审查",
+      "检测",
+      "试验"
+    ],
+    "answer": "AB",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检测主要适用于（）。",
+    "type": "multiple",
+    "options": [
+      "方法",
+      "材料",
+      "产品",
+      "过程"
+    ],
+    "answer": "BCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "确认通常是（）之间的一种平衡，",
+    "type": "multiple",
+    "options": [
+      "质量",
+      "成本",
+      "风险",
+      "技术可行性"
+    ],
+    "answer": "BCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定机构（或称为实验室）是指从事（）一种或多种活动的机构。",
+    "type": "multiple",
+    "options": [
+      "检测",
+      "检验",
+      "校准",
+      "与后续检测或校准相关的抽样"
+    ],
+    "answer": "ACD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "实验室应确保设施和环境条件满足检验检测的要求。是否有利于检测的正确实施，其判断依据有（）。",
+    "type": "multiple",
+    "options": [
+      "不会使检测结果无效56",
+      "不会对检测对象产生任何破坏",
+      "不会对所要求的测量质量产生不良影响",
+      "不会在检测过程中中断"
+    ],
+    "answer": "AC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检测设备的正确选择、装备、使用和维护直接关系到检测数据的（)。",
+    "type": "multiple",
+    "options": [
+      "可靠性",
+      "准确性",
+      "符合性",
+      "有效性"
+    ],
+    "answer": "AB",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "实验室选用的检测方法以（）发布的标准方法最为适用。",
+    "type": "multiple",
+    "options": [
+      "区域",
+      "国际",
+      "国家",
+      "行业"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "每项检测的记录应包含充分的信息以便在（）的情况下重现。",
+    "type": "multiple",
+    "options": [
+      "记录丢失、破损",
+      "可能时识别不确定度的影响因素",
+      "在尽可能接近原条件",
+      "检索"
+    ],
+    "answer": "BC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检测报告是实验室的最终产品，也是实验室工作质量的最终体现，所以报告的（）直接关系客户的切身利益和实验室自身的形象。",
+    "type": "multiple",
+    "options": [
+      "准确性",
+      "及时性",
+      "可靠性",
+      "符合性"
+    ],
+    "answer": "AC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检测的不符合不是泛指管理体系及其运作中出现的所有的不符合项，而是仅指检测过程中的任何方面或结果不符合（）的要求。",
+    "type": "multiple",
+    "options": [
+      "产品标准",
+      "其程序规定",
+      "客户约定",
+      "法律法规"
+    ],
+    "answer": "BC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检查或检验参数包括（）和运行中的装置或系统的持续安全符合情况。",
+    "type": "multiple",
+    "options": [
+      "数量",
+      "质量",
+      "安全",
+      "适用性"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "典型的检验机构有：从事进出口商品检验、特种设备检验、交通运输检验、（）等机构。",
+    "type": "multiple",
+    "options": [
+      "建设工程监理",
+      "信息安全检查",
+      "节能与环保检查",
+      "公共服务检查"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "ISO17020将检验机构分成（），本质上是对检验机构独立性的一种衡量。",
+    "type": "multiple",
+    "options": [
+      "A类",
+      "B类",
+      "C类",
+      "D类"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检验检测是合格评定的组成部分，与（）构成了世界公认的质量基础。",
+    "type": "multiple",
+    "options": [
+      "审核",
+      "标准",
+      "计量",
+      "认证认可"
+    ],
+    "answer": "BCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检验检测机构资质认定，是指（）依据有关法律法规和标准、技术规范的规定，对检验检测机构的基本条件和技术能力是否符合法律要求实施的评价许可。",
+    "type": "multiple",
+    "options": [
+      "国家市场监管总局认证认可监督管理委员会",
+      "省级监管部门",
+      "市级监管部门",
+      "区级以上级监管部门57"
+    ],
+    "answer": "AB",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检验检测机构的管理体系包括（）。",
+    "type": "multiple",
+    "options": [
+      "质量管理体系",
+      "技术管理体系",
+      "知识产权管理体系",
+      "行政管理体系"
+    ],
+    "answer": "ABD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检验检测机构的记录分为（），每项检验检测的记录应包含充分的信息并在产生时予以记录。",
+    "type": "multiple",
+    "options": [
+      "检验检验报告",
+      "质量管理记录",
+      "技术记录",
+      "体系文件"
+    ],
+    "answer": "BC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检查结果可用于支持认证。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "pH计校准时，其周围不得有任何机械振动和电磁干扰等。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "设备的期间核查是必需的．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "测量不确定度越大，表示测量能力越差。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "在评定不确定度时，对给定情况下的所有重要不确定度分量均应采用适当的分析方法加以考虑。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "ISO17020可用做认可或同行评审或其他评审的要求文件。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "检验检测机构应准确、清晰、明确和客观地出具检验检测报告或证书，可以以书面方式出具，但不可以以电子方式出具。（）58",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第五章 合格评定——检验检测",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "认可机构的组织结构和运作应保证其活动的（）。",
+    "type": "single",
+    "options": [
+      "权威性",
+      "公正性",
+      "经济性",
+      "科学性"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认证机构通过认可，表明该认证机构取得（）互认协议集团成员认可机构对认证机构能力的信任.",
+    "type": "single",
+    "options": [
+      "国际",
+      "国内",
+      "地区",
+      "以上都是"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认证机构通过认可，表明该认证机构符合认可准则要求，并具备按相应认证标准开展有关认证服务的（）。",
+    "type": "single",
+    "options": [
+      "行政许可",
+      "综合能力",
+      "基本条件",
+      "主要资源"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认可就是正式表明（）具备实施特定合格评定工作的能力的第三方证明。",
+    "type": "single",
+    "options": [
+      "认证机构",
+      "认可机构",
+      "实验室",
+      "合格评定机构"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "因为认可是政府或其授权部门做出的“第三方证明”，具有（）。",
+    "type": "single",
+    "options": [
+      "公正性",
+      "独立性",
+      "权威性",
+      "专业性"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认可是指认可机构按照相关国际标准或国家标准，对从事（）等活动的合格评定机构以及相关人员的能力实施评审，证实其满足相关标准要求，进一步证明其具有从事认证、检测和检验等活动的技术能力和管理能力，并颁发认可证书的过程。",
+    "type": "single",
+    "options": [
+      "认证",
+      "检测",
+      "检验",
+      "以上都对"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认可证书是表明认可机构认可的，合格评定机构所申请并经评审合格的活动范围已被确定的（）正式文件。",
+    "type": "single",
+    "options": [
+      "一份或一组",
+      "一份",
+      "一组",
+      "以上都对"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "管理体系认证机构认可是指认可机构依据法律法规的要求，基于国家标准（）的要求，构进行评审，证实其是否具备开展管理体系认证活动能力的过程。",
+    "type": "single",
+    "options": [
+      "GB/T27065",
+      "GB/T27011",
+      "GB/T27021",
+      "GB/T19030"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "产品认证机构认可是指认可机构依据法律法规的要求，基于国家标准GB/T27011的要求，以国家标准（）为准则，对产品认证机构进行评审，证实其是否具备开展产品认证活动能力的过程。",
+    "type": "single",
+    "options": [
+      "GB/T27065",
+      "GB/T27011",
+      "GB/T2724",
+      "GB/T19030"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "人员认证机构认可是指认可机构依据法律法规的要求，基于国家标准GB/T27011的要求，以国家标准（）为准则，对人员认证机构进行评审，证实其是否具备开展人员认证活动能力的过程。",
+    "type": "single",
+    "options": [
+      "GB/T27021",
+      "GB/T27065",
+      "GB/T27024",
+      "GB/T19030"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "检测机构和校准机构认可是指认可机构依据法律法规的要求，基于国家标准GB/T27011的要求，以国家标准（）为准则，对检测和校准实验室进行评审，证实其是否具备开展相应检测和校准活动能力的过程。",
+    "type": "single",
+    "options": [
+      "GB/T27021",
+      "GB/T27065",
+      "GB/T27024",
+      "GB/T27025"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定的活动包括检测、检验、认证以及对（）机构的认可。",
+    "type": "single",
+    "options": [
+      "认证",
+      "合格评定",
+      "认可",
+      "实验室"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "如果仅采用复评的方式对合格评定机构进行监视，则复评的时间间隔不应超过（）年；如果采用复评与监督相结合的方式，则认可机构应至少每(年进行一次复评，但现场监督评审的时间间隔不应当超过（）年。",
+    "type": "single",
+    "options": [
+      "2/5/1",
+      "2/5/2",
+      "1/3/2",
+      "1/5/1"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "对于获得认可的合格评定机构，认可机构应定期公开已认可的合格评定机构的认可状态信息，这些信息包括（）。",
+    "type": "single",
+    "options": [
+      "已认可的合格评定机构的名称和地址",
+      "认可的批准日期，适用时，标注认可的终止日期",
+      "简要和(或)详尽的认可范围。只提供简要范围时，应说明如何获得详尽范围",
+      "以上都对"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "当认可机构发现在广告、目录等宣传材料中错误使用认可资格或以误导方式使用认可标识时，合格评定机构应采取适当措施予以处理，严重时可以（）合格评定机构的认可资格。",
+    "type": "single",
+    "options": [
+      "撤销",
+      "取消",
+      "暂停",
+      "注销"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认可工作及认可制度的建立，在我国的发展经历了一个逐步发展的过程。主要经历了三个阶段：从萌芽到形成概念阶段、从概念到开展工作阶段、从开展工作到（）的认可制度阶段。",
+    "type": "single",
+    "options": [
+      "成熟运作",
+      "形成制度化",
+      "形成标准化",
+      "广泛普及"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "（）年8月由原国家质量技术监督局认证与实验室评审管理司和原国家出人境认证监认可的统一管理和行政监管。",
+    "type": "single",
+    "options": [
+      "2001",
+      "2002",
+      "2003",
+      "2004"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "（）年12月23日，人员认证工作由中国合格评定国家认可中心移交中国认证认可协",
+    "type": "single",
+    "options": [
+      "2004",
+      "2005",
+      "2006",
+      "2007"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "（）年3月31日，在整合中国认证机构国家认可委员会(CNAB)和中国实验室国家认可委员会(CNAL)的基础上，成立中国合格评定国家认可委员会(CNAS)，实现了我国认可体系的集中统一，形成了“统一体系、共同参与”的认可工作体制。",
+    "type": "single",
+    "options": [
+      "2004",
+      "2005",
+      "2006",
+      "2007"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "中国合格评定国家认可委员会(CNAS)是根据《中华人民共和国认证认可条例》的规定，机构的认可工作。",
+    "type": "single",
+    "options": [
+      "CNCA",
+      "CCAA",
+      "CNAB",
+      "CNAL"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "CNAS按照国际标准（）建立和保持认可管理体系，为国内外的合格评定机构提供认可服务。",
+    "type": "single",
+    "options": [
+      "ISO17011",
+      "ISO9001",
+      "ISO17025",
+      "ISO17034"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "CNAS现有（）项基本认可制度、（）个专项认可制度和（）个分项认可制度。",
+    "type": "single",
+    "options": [
+      "11/25/34",
+      "25/11/34",
+      "28/11/25",
+      "11/8/34"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "（）年，中国认可机构作为首批成员加人QMS领域国际认可互认体系。",
+    "type": "single",
+    "options": [
+      "1995",
+      "1996",
+      "1997",
+      "1998()认证。",
+      "QMS",
+      "良好生产规范(GMP)",
+      "HACCP",
+      "FSMS"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认可机构是对合格评定机构进行能力评审的（）机构。",
+    "type": "single",
+    "options": [
+      "第一方",
+      "第二方",
+      "第三方",
+      "以上都不对"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认可机构的权力通常来源于（），认可机构应是经注册的法律实体。",
+    "type": "single",
+    "options": [
+      "行业协会",
+      "法律",
+      "政府",
+      "以上都不对"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认可证书是认可机构颁发的，供认可的（）使用的，表明所确定的活动范围已被认可的一份或一组正式文件。",
+    "type": "single",
+    "options": [
+      "认证机构",
+      "检测机构",
+      "检验机构",
+      "合格评定机构"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "（）是正式表明检测和/或校准实验室具备实施特定指定类型的检测和/或校准能力的第三方证明.",
+    "type": "single",
+    "options": [
+      "管理体系认证机构认可"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "暂停认可是使（）认可范围暂时无效的评审过程。",
+    "type": "single",
+    "options": [
+      "部分",
+      "全部",
+      "部分或全部",
+      "以上都不对65"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认可机构对合格评定机构进行能力评价时，应制定（），并将相关信息进行公开，并按照适当的时间间隔进行调整或者更新。",
+    "type": "multiple",
+    "options": [
+      "认可原则",
+      "认可流程",
+      "认可准则",
+      "资源条件"
+    ],
+    "answer": "BC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认可证明可以增强（）对合格评定机构的信任，对经过认可的合格评定机构所评定的产品、服务、过程、体系及人员等的信任。",
+    "type": "multiple",
+    "options": [
+      "政府",
+      "监管者",
+      "公众",
+      "员工"
+    ],
+    "answer": "ABC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "CNAS制定了中国认可制度的管理体系，管理体系由认可规范文件来体现．由（）组成。",
+    "type": "multiple",
+    "options": [
+      "认可规则",
+      "认可准则",
+      "认可指南",
+      "认可方案"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "从活动的性质上看，认可可能是（）的。",
+    "type": "multiple",
+    "options": [
+      "指定性",
+      "强制性",
+      "自愿性",
+      "客户要求（）中《中》执业资格，予以承认的合格评定活动。",
+      "认证机构",
+      "检查机构",
+      "实验室",
+      "从事认证活动人员的能力和资格"
+    ],
+    "answer": "BC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "《中华人民共和国认证认可条例》中，认可是由认可机构对（）等认证活动人员的能力和执业资格予以承认的合格评定活动。",
+    "type": "multiple",
+    "options": [
+      "认证机构",
+      "检查机构",
+      "实验室",
+      "从事评审、审核"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认可一般分为（）。",
+    "type": "multiple",
+    "options": [
+      "认证机构认可",
+      "检验机构认可",
+      "检测机构认可",
+      "评审、审核等认证活动人员的能力认可"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "检测机构认可通常包括（）。",
+    "type": "multiple",
+    "options": [
+      "检测机构认可",
+      "检验机构认可",
+      "校准机构认可",
+      "检定机构认可"
+    ],
+    "answer": "AC",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "通常情况下，认证机构分为（）等。",
+    "type": "multiple",
+    "options": [
+      "服务认证机构",
+      "管理体系认证机构",
+      "产品认证机构",
+      "人员认证机构"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认可活动为与认证有关的各相关方提供了认证机构（）相关的公正性与专业性的信息，以此对认证活动建立和传递信任。",
+    "type": "multiple",
+    "options": [
+      "认证范围",
+      "管理",
+      "认证项目",
+      "实施能力"
+    ],
+    "answer": "BD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "合格评定机构还可以根据自身经营的需要向认可机构申请（）认可，认可机构应制定66-相关的程序和准则。",
+    "type": "multiple",
+    "options": [
+      "扩大",
+      "暂停",
+      "撤销",
+      "缩小"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "多选题"
+    ]
+  },
+  {
+    "content": "认可准则（C系列）规定NS认可机构应满足的基本要求，包括基本准则（如等同采用的相关ISO/IE标准、导则等）以及对其的应用指南或应用说明文件。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "经认可的合格评定机构可以在其颁发的所有证明（证书）上使用认可标识，是其获得认可资格的标志。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "认可机构应是经注册的法律实体，政府认可机构因其政府身份而被视为法律实体．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "认可指南（G系列）是CNAS对认可准则的说明或应用指南，包括通用和专项说明或应用指南类文件，是被认可的合格评定机构应满足的基本要求。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "2003年9月，我国颁布《中华人民共和国产品质量法》，使认证认可工作全面走上法制化的道路。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "认可机构是指实施认可的权威机构，通常认可机构的权限源自政府．（）",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "撤销认可是取消部分或全部认可范围的评审过程。（）",
+    "type": "judge",
+    "options": [],
+    "answer": "错误",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "全体委员会是认可委员会的最高权力机构．（）67",
+    "type": "judge",
+    "options": [],
+    "answer": "正确",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "判断题"
+    ]
+  },
+  {
+    "content": "对（）的控制应在管理体系中加以识别。",
+    "type": "single",
+    "options": [
+      "关键过程",
+      "关键特性",
+      "外包过程",
+      "管理活动"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "关于认证标志的说法，下列错误的是（）。",
+    "type": "single",
+    "options": [
+      "自愿性认证标志包括国家统一的自愿性认证标志和认证机构自行制定的认证标志",
+      "认证标志需经备案方可使用",
+      "强制性认证标志和国家统一的自愿性认证标志属于国家专有认证标志",
+      "认证机构自行制定的认证标志是指认证机构专有的认证标志"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "机构应（）实施和保持一个能支持和证明持续达到标准要求的管理体系。",
+    "type": "single",
+    "options": [
+      "立一个内部框架",
+      "形成一套整合型模式",
+      "建立并形成文件",
+      "建立准则和方法"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "以认证为目的的合格评定，与标准、（）一起，被世界贸易组织《技术性贸易措施协定》作为三大技术性贸易措施。",
+    "type": "single",
+    "options": [
+      "技术法规",
+      "认证认可",
+      "计量",
+      "检验检测"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "GB/T27001标准（）用于合格评定活动。",
+    "type": "single",
+    "options": [
+      "直接",
+      "不能用于",
+      "不单独",
+      "不单独直接"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "计量、标准、合格评定三者旨在一定范围内实现（），达到最佳效果，促进经济和社会发展。",
+    "type": "single",
+    "options": [
+      "相互作用",
+      "互为作用",
+      "全链条作用",
+      "协调一致"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定规范化文件中的“保密性”通用要素，其核心意思是（），",
+    "type": "single",
+    "options": [
+      "涉密程度",
+      "涉密属性",
+      "确定密级",
+      "保密"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "在实施合格评定活动中赋有保密责任的人员有（）。",
+    "type": "single",
+    "options": [
+      "机构的相关人员",
+      "在实施合格评定活动中获得或产生所有信息的相关入员",
+      "机构所有涉密人员",
+      "机构内外所有涉密人员"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "信息（）是有关保障公民了解权和对了解权加以必要限制而组成的法律制度。",
+    "type": "single",
+    "options": [
+      "公开",
+      "保密",
+      "开放",
+      "机密71"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "合格评定机构应建立对投诉和申诉（）过程，并形成文件。",
+    "type": "single",
+    "options": [
+      "接收",
+      "评价",
+      "做出决定",
+      "接收、评价和做出决定的过程"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "国家认证认可监督管理委员会在（）日正式实施的《认监委网上信息公开规定》。",
+    "type": "single",
+    "options": [
+      "2006年5月1日",
+      "2009年6月1日",
+      "2008年5月1日",
+      "2008年10月1日"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "《合格评定管理体系审核认证机构第1部分要求》的国际标准是（）。",
+    "type": "single",
+    "options": [
+      "ISO/IEC17011",
+      "ISO/IEC17024",
+      "ISO/IEC17025",
+      "ISO/IEC17021"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "认证人员应遵守的工作规范包括（）。",
+    "type": "single",
+    "options": [
+      "诚实正直、公正表达、职业素养、保密性、独立性和基于证据的方法",
+      "懂得变通、灵活",
+      "勤奋努力、加班加点",
+      "以上都不对"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "单选题"
+    ]
+  },
+  {
+    "content": "测量不确定度来源包括（但不限于）（）。",
+    "type": "multiple",
+    "options": [
+      "被测物品的性能和状态",
+      "所用的参考标准和参考物质",
+      "所用方法和设备、环境条件",
+      "操作人员72证活动中能够接触各类保密信息的人员(包括代表其工作的委员会，内部或外部机构的人员)签订法律文件，对在各个层次从事认证活动时获得或产生的所有信息的管理负责。73"
+    ],
+    "answer": "ABCD",
+    "analysis": "",
+    "difficulty": 1,
+    "categoryName": "第六章 合格评定一认可",
+    "tags": [
+      "多选题"
+    ]
+  }
+]

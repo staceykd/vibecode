@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="css/styles.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 </head>
 <body>
 <div id="app">
@@ -37,6 +38,9 @@
       </a>
       <a href="#" class="nav-item" data-page="online">
         <span class="nav-icon">🌐</span>在线题库
+      </a>
+      <a href="#" class="nav-item" data-page="convert">
+        <span class="nav-icon">🔄</span>格式转换
       </a>
     </nav>
     <div class="sidebar-footer">
@@ -86,6 +90,13 @@
             <div class="stat-label">正确率</div>
           </div>
         </div>
+        <div class="stat-card stat-teal">
+          <div class="stat-icon">💾</div>
+          <div class="stat-info">
+            <div class="stat-value" id="statDbSize">0 KB</div>
+            <div class="stat-label">数据库占用</div>
+          </div>
+        </div>
       </div>
 
       <div class="dashboard-row">
@@ -117,6 +128,53 @@
             <div id="categoryStats" class="category-stats">
               <p class="empty-text">暂无分类数据</p>
             </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>💾 数据库存储详情</h3>
+          <button class="btn btn-sm btn-ghost" id="refreshDbStats">🔄 刷新</button>
+        </div>
+        <div class="card-body">
+          <div class="db-stats-overview">
+            <div class="db-overview-item">
+              <div class="db-overview-value" id="dbTotalSize">0 B</div>
+              <div class="db-overview-label">IndexedDB 总占用</div>
+            </div>
+            <div class="db-overview-item">
+              <div class="db-overview-value" id="dbTotalRecords">0</div>
+              <div class="db-overview-label">总记录数</div>
+            </div>
+            <div class="db-overview-item">
+              <div class="db-overview-value" id="lsSize">0 B</div>
+              <div class="db-overview-label">LocalStorage 占用</div>
+            </div>
+            <div class="db-overview-item">
+              <div class="db-overview-value" id="dbEstQuota">-</div>
+              <div class="db-overview-label">预估剩余空间</div>
+            </div>
+          </div>
+          <div class="db-store-stats">
+            <h4>📊 分类存储详情</h4>
+            <table class="table" id="dbStoreTable">
+              <thead>
+                <tr>
+                  <th>数据仓库</th>
+                  <th>记录数</th>
+                  <th>占用空间</th>
+                  <th>占比</th>
+                </tr>
+              </thead>
+              <tbody id="dbStoreTableBody">
+                <tr><td colspan="4" class="empty">加载中...</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="db-stats-actions">
+            <button class="btn btn-sm btn-danger" id="clearDbBtn">🗑️ 清空所有数据</button>
+            <span class="hint" style="margin-left: 12px;">清空后不可恢复，请谨慎操作</span>
           </div>
         </div>
       </div>
@@ -214,18 +272,77 @@
       <div class="card">
         <div class="card-header">
           <h3>从文档导入题目</h3>
-          <span class="badge badge-info">支持 Word/Excel/CSV/TXT/Markdown</span>
+          <span class="badge badge-info">支持 Word/Excel/CSV/TXT/Markdown/PDF</span>
         </div>
         <div class="card-body">
           <div class="import-options">
-            <label class="upload-area" id="uploadArea">
-              <input type="file" id="fileInput" accept=".doc,.docx,.xls,.xlsx,.csv,.txt,.md" multiple hidden>
-              <div class="upload-content">
-                <div class="upload-icon">📁</div>
-                <p><strong>点击选择文件</strong> 或拖拽文件到此处</p>
-                <p class="hint">支持 .docx, .xlsx, .csv, .txt, .md 格式</p>
+            <div style="display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap;">
+              <label class="upload-area" id="uploadArea">
+                <input type="file" id="fileInput" accept=".doc,.docx,.xls,.xlsx,.csv,.txt,.md,.json,.pdf" multiple hidden>
+                <div class="upload-content">
+                  <div class="upload-icon">📁</div>
+                  <p><strong>点击选择文件</strong> 或拖拽文件到此处</p>
+                  <p class="hint">支持 .docx, .xlsx, .csv, .txt, .md, .json, .pdf 格式</p>
+                </div>
+              </label>
+              <div style="flex: 1; min-width: 200px;">
+                <label style="display: block; font-size: 14px; color: var(--text-secondary); margin-bottom: 6px;">📂 选择目标分类</label>
+                <select id="importCategorySelect" class="select" style="width: 100%;">
+                  <option value="">-- 使用题目中的分类或默认分类 --</option>
+                </select>
+                <p class="hint" style="margin-top: 6px;">选择后，导入的题目将保存到该分类下；不选择则根据题目内容中的分类信息自动归类</p>
               </div>
-            </label>
+            </div>
+          </div>
+
+          <!-- PDF 导入 -->
+          <div class="pdf-import-section" style="margin-top: 24px; padding-top: 24px; border-top: 2px dashed var(--border);">
+            <h4 style="margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+              <span style="font-size: 20px;">📄</span> PDF 智能导入（支持扫描版）
+              <span class="badge badge-info" style="font-size: 11px;">OCR 文字识别</span>
+            </h4>
+            <p class="hint" style="margin-bottom: 16px;">
+              支持普通 PDF（直接提取文字）和扫描版图片 PDF（通过 OCR 识别）。建议扫描版 PDF 搭配本地后端服务使用，以获得更高的识别精度。
+            </p>
+            <div class="pdf-import-options" style="display: flex; gap: 20px; flex-wrap: wrap;">
+              <div style="flex: 1; min-width: 280px;">
+                <label class="upload-area" id="pdfUploadArea">
+                  <input type="file" id="pdfFileInput" accept=".pdf" hidden>
+                  <div class="upload-content">
+                    <div class="upload-icon">📄</div>
+                    <p><strong>选择 PDF 文件</strong> 或拖拽到此处</p>
+                    <p class="hint">支持 .pdf 格式，可批量选择</p>
+                  </div>
+                </label>
+              </div>
+              <div style="flex: 1; min-width: 280px;">
+                <div class="form-group">
+                  <label style="display: block; font-size: 14px; color: var(--text-secondary); margin-bottom: 6px;">🔧 处理方式</label>
+                  <div class="radio-group" style="display: flex; gap: 16px; margin-bottom: 12px;">
+                    <label class="radio-label">
+                      <input type="radio" name="pdfMode" value="auto" checked>
+                      <span>自动检测（推荐）</span>
+                    </label>
+                    <label class="radio-label">
+                      <input type="radio" name="pdfMode" value="backend">
+                      <span>后端 OCR 服务</span>
+                    </label>
+                    <label class="radio-label">
+                      <input type="radio" name="pdfMode" value="client">
+                      <span>浏览器本地处理</span>
+                    </label>
+                  </div>
+                </div>
+                <div class="form-group" id="backendUrlGroup">
+                  <label style="display: block; font-size: 14px; color: var(--text-secondary); margin-bottom: 6px;">🌐 后端服务地址</label>
+                  <input type="text" id="pdfBackendUrl" class="input" placeholder="http://localhost:5000" value="http://localhost:5000">
+                  <p class="hint" style="margin-top: 4px;">启动本地 PDF 处理服务：python pdf_server.py</p>
+                </div>
+                <button class="btn btn-primary" id="startPdfImportBtn" style="width: 100%; margin-top: 8px;">🚀 开始 PDF 导入</button>
+              </div>
+            </div>
+            <div id="pdfImportProgress" class="pdf-progress" style="display: none; margin-top: 16px;"></div>
+            <div id="pdfImportResult" class="pdf-import-result" style="display: none; margin-top: 16px;"></div>
           </div>
 
           <div class="import-help">
@@ -297,36 +414,77 @@ D. 选项D
     <section id="page-online" class="page">
       <div class="card">
         <div class="card-header">
-          <h3>在线题库</h3>
-          <span class="badge badge-info">从网络导入题库 JSON</span>
+          <h3>🌐 在线题库导入</h3>
+          <span class="badge badge-info">支持 JSON 格式标准</span>
         </div>
         <div class="card-body">
           <div class="online-import">
             <div class="form-group">
-              <label>题库 URL</label>
-              <input type="url" id="onlineUrl" class="input" placeholder="https://example.com/questions.json">
-              <p class="hint">输入远程 JSON 文件地址，格式需符合题库规范</p>
+              <label>🔗 题库 URL</label>
+              <div style="display:flex;gap:8px;">
+                <input type="url" id="onlineUrl" class="input" placeholder="https://example.com/questions.json" style="flex:1;">
+                <button class="btn btn-primary" id="fetchOnlineBtn">📥 从 URL 导入</button>
+              </div>
+              <p class="hint">输入远程 JSON 文件地址。注意：由于浏览器 CORS 限制，部分远程地址可能无法直接访问</p>
             </div>
-            <button class="btn btn-primary" id="fetchOnlineBtn">📥 从 URL 导入</button>
           </div>
 
           <div class="divider"><span>或</span></div>
 
           <div class="online-import">
             <div class="form-group">
-              <label>粘贴 JSON</label>
-              <textarea id="onlineJson" class="textarea" rows="6" placeholder='[&#10;  {&#10;    "content": "题目",&#10;    "type": "single",&#10;    "options": ["A", "B", "C", "D"],&#10;    "answer": "A",&#10;    "categoryName": "分类名"&#10;  }&#10;]'></textarea>
+              <label>📋 粘贴 JSON</label>
+              <textarea id="onlineJson" class="textarea" rows="8" placeholder='在此粘贴 JSON 格式的题库数据...'></textarea>
+              <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;">
+                <button class="btn btn-primary" id="importJsonBtn">📥 解析 JSON 导入</button>
+                <button class="btn btn-secondary" id="clearJsonBtn">🗑️ 清空</button>
+                <button class="btn btn-ghost" id="loadSampleBtn">📄 加载示例格式</button>
+              </div>
             </div>
-            <button class="btn btn-primary" id="importJsonBtn">📥 解析 JSON 导入</button>
           </div>
 
           <div class="divider"><span>或</span></div>
 
           <div class="online-import">
             <div class="form-group">
-              <label>从本地 JSON 文件导入</label>
-              <input type="file" id="jsonFileInput" accept=".json" class="input" hidden>
-              <button class="btn btn-secondary" id="pickJsonFileBtn">📂 选择 JSON 文件</button>
+              <label>📂 从本地 JSON 文件导入</label>
+              <input type="file" id="jsonFileInput" accept=".json" hidden>
+              <button class="btn btn-secondary" id="pickJsonFileBtn">选择 JSON 文件</button>
+            </div>
+          </div>
+
+          <div id="onlineImportResult" class="import-result"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>📖 JSON 格式规范</h3>
+        </div>
+        <div class="card-body">
+          <div class="format-examples" style="grid-template-columns:1fr;">
+            <div class="format-example">
+              <strong>标准格式示例：</strong>
+              <pre>[
+  {
+    "content": "题目内容",
+    "type": "single",
+    "options": ["选项A", "选项B", "选项C", "选项D"],
+    "answer": "B",
+    "analysis": "答案解析（可选）",
+    "categoryName": "分类名称（可选）",
+    "difficulty": 3
+  }
+]</pre>
+              <p class="hint" style="margin-top:8px;">
+                <strong>字段说明：</strong><br>
+                • <code>content</code> - 题目内容（必填）<br>
+                • <code>type</code> - 题型：single(单选)、multiple(多选)、boolean(判断)、fill(填空)、essay(简答)<br>
+                • <code>options</code> - 选项数组（单选/多选/判断题必填）<br>
+                • <code>answer</code> - 答案（单选/B，多选/A,B,C，判断/对或错，填空/文本）<br>
+                • <code>categoryName</code> - 自动创建对应分类<br>
+                • <code>difficulty</code> - 难度 1-5
+              </p>
             </div>
           </div>
         </div>
@@ -334,12 +492,198 @@ D. 选项D
 
       <div class="card">
         <div class="card-header">
-          <h3>推荐公开题库</h3>
+          <h3>📚 推荐公开题库</h3>
+          <span class="badge badge-info">点击一键加载</span>
         </div>
         <div class="card-body">
           <div class="recommended-list" id="recommendedList">
-            <p class="empty-text">暂无推荐题库</p>
+            <p class="empty-text">正在加载推荐题库...</p>
           </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>📊 在线导入统计</h3>
+          <button class="btn btn-sm btn-ghost" id="clearOnlineStatsBtn">清空记录</button>
+        </div>
+        <div class="card-body">
+          <div id="onlineStats" class="online-stats">
+            <p class="empty-text">暂无导入统计</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 格式转换 -->
+    <section id="page-convert" class="page">
+      <div class="card">
+        <div class="card-header">
+          <h3>🔄 JSON 格式转换器</h3>
+          <span class="badge badge-info">将任意格式 JSON 转换为系统标准格式</span>
+        </div>
+        <div class="card-body">
+          <div class="convert-tabs">
+            <button class="convert-tab active" data-tab="upload">📁 文件上传</button>
+            <button class="convert-tab" data-tab="paste">📋 粘贴 JSON</button>
+          </div>
+
+          <!-- 上传模式 -->
+          <div class="convert-tab-content active" id="tab-upload">
+            <label class="upload-area" id="convertUploadArea">
+              <input type="file" id="convertFileInput" accept=".json" hidden>
+              <div class="upload-content">
+                <div class="upload-icon">📄</div>
+                <p><strong>点击选择 JSON 文件</strong> 或拖拽文件到此处</p>
+                <p class="hint">支持任意格式的 JSON 题库文件</p>
+              </div>
+            </label>
+          </div>
+
+          <!-- 粘贴模式 -->
+          <div class="convert-tab-content" id="tab-paste">
+            <div class="form-group">
+              <label>粘贴 JSON 数据</label>
+              <textarea id="convertJsonInput" class="textarea" rows="10" placeholder="在此粘贴需要转换的 JSON 数据..."></textarea>
+            </div>
+          </div>
+
+          <div id="convertSourceInfo" class="convert-source-info" style="display:none;"></div>
+
+          <div class="convert-actions">
+            <button class="btn btn-primary" id="analyzeJsonBtn">🔍 分析并识别格式</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 格式识别结果 -->
+      <div class="card" id="convertResultCard" style="display:none;">
+        <div class="card-header">
+          <h3>📋 格式分析结果</h3>
+          <div class="convert-header-actions">
+            <span id="detectedFormat" class="badge"></span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="format-detect-info">
+            <div class="info-row">
+              <span class="info-label">检测到的格式：</span>
+              <span id="detectedFormatName" class="info-value">未知</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">题目数量：</span>
+              <span id="detectedQuestionCount" class="info-value">0</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">题型分布：</span>
+              <span id="detectedTypeStats" class="info-value">-</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">识别状态：</span>
+              <span id="detectedStatus" class="info-value">待转换</span>
+            </div>
+          </div>
+
+          <div class="convert-options">
+            <h4>⚙️ 转换选项</h4>
+            <div class="options-grid">
+              <div class="form-group">
+                <label>转换模式</label>
+                <select id="convertMode" class="select">
+                  <option value="auto">自动识别并转换（推荐）</option>
+                  <option value="custom">手动映射字段</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>默认分类名（未指定分类时使用）</label>
+                <input type="text" id="convertCategory" class="input" placeholder="例如：导入题库">
+              </div>
+            </div>
+          </div>
+
+          <!-- 手动映射选项 -->
+          <div class="custom-mapping" id="customMapping" style="display:none;">
+            <h4>🔧 字段映射配置</h4>
+            <p class="hint">将源 JSON 中的字段名映射为系统标准字段</p>
+            <div class="mapping-table" id="mappingTable"></div>
+            <button class="btn btn-sm btn-ghost" id="addMappingRow">+ 添加映射</button>
+          </div>
+
+          <div class="convert-actions">
+            <button class="btn btn-primary" id="doConvertBtn">🔄 执行转换</button>
+            <button class="btn btn-ghost" id="resetConvertBtn">🔄 重新分析</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 转换结果 -->
+      <div class="card" id="convertOutputCard" style="display:none;">
+        <div class="card-header">
+          <h3>✅ 转换结果预览</h3>
+          <div class="convert-header-actions">
+            <span id="convertStats" class="badge badge-success"></span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="convert-stats-bar">
+            <div class="stat-item">
+              <strong id="convertedCount">0</strong>
+              <span>成功转换</span>
+            </div>
+            <div class="stat-item">
+              <strong id="failedCount">0</strong>
+              <span>转换失败</span>
+            </div>
+            <div class="stat-item">
+              <strong id="convertedTypes">0</strong>
+              <span>题型覆盖</span>
+            </div>
+          </div>
+
+          <div class="output-preview">
+            <h4>📄 转换后 JSON 预览</h4>
+            <textarea id="convertOutput" class="textarea" rows="12" readonly></textarea>
+          </div>
+
+          <div class="convert-actions">
+            <button class="btn btn-primary" id="importConvertedBtn">📥 导入到题库</button>
+            <button class="btn btn-secondary" id="downloadConvertedBtn">💾 下载 JSON</button>
+            <button class="btn btn-ghost" id="copyConvertedBtn">📋 复制到剪贴板</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 支持的格式说明 -->
+      <div class="card">
+        <div class="card-header">
+          <h3>📚 支持的 JSON 格式</h3>
+        </div>
+        <div class="card-body">
+          <div class="formats-grid">
+            <div class="format-card">
+              <h4>📦 标准题库格式</h4>
+              <p>数组形式，每项为题目对象</p>
+              <pre>[{ "question": "题目", "options": ["A","B"], "answer": "A" }]</pre>
+            </div>
+            <div class="format-card">
+              <h4>🎯 带元数据格式</h4>
+              <p>包含 category/tags/difficulty 等附加字段</p>
+              <pre>{ "questions": [...], "metadata": {...} }</pre>
+            </div>
+            <div class="format-card">
+              <h4>📊 嵌套分组格式</h4>
+              <p>按分类/章节嵌套的结构</p>
+              <pre>{ "category": [{ "items": [...] }] }</pre>
+            </div>
+            <div class="format-card">
+              <h4>🔗 常见变体格式</h4>
+              <p>支持 question/content/title 等多种字段名</p>
+              <pre>{ "q": "题目", "opts": [...], "ans": "A" }</pre>
+            </div>
+          </div>
+          <p class="hint" style="margin-top:16px;">
+            💡 转换器会自动识别以上格式，对于无法自动识别的格式，可使用手动映射功能指定字段对应关系。
+          </p>
         </div>
       </div>
     </section>
@@ -564,6 +908,14 @@ D. 选项D
 
 <!-- 隐藏的文件导入 -->
 <input type="file" id="importDataFile" accept=".json" hidden>
+
+<!-- PDF.js for client-side PDF processing -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+  if (window.pdfjsLib) {
+    window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+  }
+</script>
 </body>
 <script src="js/db.js"></script>
 <script src="js/app.js"></script>

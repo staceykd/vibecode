@@ -141,14 +141,20 @@ window.DB = {
     all: () => getAll(STORES.CATEGORIES),
     get: (id) => getById(STORES.CATEGORIES, id),
     add: (item) => addItem(STORES.CATEGORIES, { ...item, createdAt: Date.now() }),
+    create: (item) => addItem(STORES.CATEGORIES, { ...item, createdAt: Date.now() }),
     update: (item) => putItem(STORES.CATEGORIES, item),
     delete: (id) => deleteItem(STORES.CATEGORIES, id),
-    byParent: (parentId) => queryByIndex(STORES.CATEGORIES, 'parentId', parentId || 0)
+    byParent: (parentId) => queryByIndex(STORES.CATEGORIES, 'parentId', parentId || 0),
+    findByName: async (name) => {
+      const all = await getAll(STORES.CATEGORIES);
+      return all.find(c => c.name === name) || null;
+    }
   },
   questions: {
     all: () => getAll(STORES.QUESTIONS),
     get: (id) => getById(STORES.QUESTIONS, id),
     add: (item) => addItem(STORES.QUESTIONS, { ...item, createdAt: Date.now() }),
+    create: (item) => addItem(STORES.QUESTIONS, { ...item, createdAt: Date.now() }),
     update: (item) => putItem(STORES.QUESTIONS, item),
     delete: (id) => deleteItem(STORES.QUESTIONS, id),
     byCategory: (catId) => queryByIndex(STORES.QUESTIONS, 'categoryId', catId),
