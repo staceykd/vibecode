@@ -112,8 +112,3 @@ curl -F "file=@test11.pdf" http://localhost:5000/api/import-pdf
 欢迎提 Issue、提交 PR 或在代码中直接改进解析逻辑。当前仓库未指定开源许可证；如果你希望他人复用，请添加 LICENSE 文件（推荐 MIT）。
 
 ---
-
-如果你愿意，我可以：
-- 把这个 README.md 提交到仓库（我现在可以直接创建文件）
-- 把 README 写成中英文双语版本
-- 根据你想突出的点（例如演示 GIF、部署到 GitHub Pages 指南）扩展 README
