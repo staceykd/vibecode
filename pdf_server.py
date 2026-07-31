@@ -18,7 +18,7 @@ import os
 import tempfile
 import traceback
 
-from flask import Flask, request, jsonify
+from flask import Flask, request, jsonify, send_file
 from flask_cors import CORS
 
 app = Flask(__name__)
@@ -133,7 +133,8 @@ CN_NUM_MAP = {'一': 1, '二': 2, '三': 3, '四': 4, '五': 5, '六': 6, '七':
 
 SKIP_PATTERNS = ['免费资料下载', '扫码考试', '微信公众号', '配套官方',
                  '合格评定基础', '分章题库', '说明：本题库',
-                 '扫码考试工具', '更多资料', '关注微信']
+                 '扫码考试工具', '更多资料', '关注微信',
+                 '获取该题详解']
 
 
 def should_skip(line):
@@ -142,7 +143,11 @@ def should_skip(line):
             return True
     if re.match(r'^[-]\s*\d+\s*[-]$', line):
         return True
-    if len(line.strip()) < 2:
+    stripped = line.strip()
+    if len(stripped) < 1:
+        return True
+    # 跳过纯标点符号行 (但保留数字和字母)
+    if re.match(r'^[\s\-_|\.*·]+$', stripped):
         return True
     return False
 
@@ -244,8 +249,7 @@ def parse_questions(lines):
             i += 1
             continue
         
-        # 表格形式答案: "题号 1 2 3 ..." + "答案 A B C ..."
-        # 先检查当前行是否是题号行
+        # 表格形式答案: "题号 1 2 3 ..." + "答案 A B C ..." (横向)
         qh_match = re.match(r'^题号[：:]*\s*(.+)', line)
         if qh_match:
             q_nums_str = qh_match.group(1).strip()
@@ -259,7 +263,6 @@ def parse_questions(lines):
                     ans_str = ans_match.group(1).strip()
                     ans_list = re.findall(r'[A-Da-d√×]', ans_str)
                     
-                    # 将题号和答案一一对应
                     for idx, qnum_str in enumerate(q_nums):
                         if idx < len(ans_list):
                             qnum = int(qnum_str)
@@ -271,16 +274,15 @@ def parse_questions(lines):
                             key = get_chapter_key(current_answer_chapter_num, qnum)
                             answer_map[key] = ans
                     
-                    i += 2  # 跳过两行
+                    i += 2
                     continue
         
-        # 也支持答案行在前的情况: 先检测答案行，再检测题号行
+        # 也支持答案行在前的情况(横向)
         ans_line_match = re.match(r'^答案[：:]*\s*(.+)', line)
         if ans_line_match:
             ans_str = ans_line_match.group(1).strip()
             ans_list = re.findall(r'[A-Da-d√×]', ans_str)
             
-            # 检查上一行是否是题号行
             if i > 0:
                 prev_line = lines[i - 1]
                 qh_prev_match = re.match(r'^题号[：:]*\s*(.+)', prev_line)
@@ -288,7 +290,6 @@ def parse_questions(lines):
                     q_nums_str = qh_prev_match.group(1).strip()
                     q_nums = re.findall(r'\d+', q_nums_str)
                     
-                    # 将题号和答案一一对应
                     for idx, qnum_str in enumerate(q_nums):
                         if idx < len(ans_list):
                             qnum = int(qnum_str)
@@ -300,8 +301,55 @@ def parse_questions(lines):
                             key = get_chapter_key(current_answer_chapter_num, qnum)
                             answer_map[key] = ans
                     
-                    i += 1  # 跳过当前行
+                    i += 1
                     continue
+        
+        # 垂直表格形式: "题号" 标题后跟数字行, "答案" 标题后跟答案行
+        # 检测 "题号" 标题
+        if line.strip() == '题号' or line.strip() == '题号:':
+            # 收集题号数字
+            j = i + 1
+            nums = []
+            while j < len(lines):
+                num_line = lines[j].strip()
+                if num_line == '答案' or num_line == '答案:':
+                    break
+                num_match = re.match(r'^\d+[.．]?$', num_line)
+                if num_match:
+                    nums.append(int(num_line.rstrip('.．')))
+                    j += 1
+                elif num_line == '':
+                    j += 1
+                else:
+                    break
+            
+            # 如果找到答案标题，收集答案
+            if j < len(lines) and (lines[j].strip() == '答案' or lines[j].strip() == '答案:'):
+                j += 1  # 跳过 "答案" 标题
+                k = 0
+                while j < len(lines) and k < len(nums):
+                    ans_line = lines[j].strip()
+                    if ans_line == '题号' or ans_line == '题号:':
+                        break
+                    # 答案可能是单个字母或多个字母(多选)，包括 OCR 变体
+                    if re.match(r'^[A-Da-d√×x]+$', ans_line):
+                        raw_ans = ans_line
+                        if raw_ans in ['√', '×', 'x']:
+                            ans = '正确' if raw_ans == '√' else '错误'
+                        else:
+                            ans = raw_ans.upper()
+                        qnum = nums[k]
+                        key = get_chapter_key(current_answer_chapter_num, qnum)
+                        answer_map[key] = ans
+                        k += 1
+                        j += 1
+                    elif ans_line == '':
+                        j += 1
+                    else:
+                        break
+                
+                i = j
+                continue
         
         i += 1
     
@@ -330,12 +378,41 @@ def parse_questions(lines):
             questions.append(current_q)
             current_q = None
     
+    in_question_section = False  # 是否已经进入题目section (after seeing section header or answer table)
+    
     i = 0
     while i < len(lines):
         line = lines[i]
         
         if should_skip(line):
             i += 1
+            continue
+        
+        # 跳过干扰文字
+        if line.strip() in ['获取该题详解', '获取该题详解。']:
+            i += 1
+            continue
+        
+        # 题号/答案表格处理: 消耗整个表格块
+        if line.strip() in ['题号', '题号:']:
+            j = i + 1
+            # 跳过所有纯数字行 (包括带小数点的，如 "41.")
+            while j < len(lines) and re.match(r'^\d+[.．]?$', lines[j].strip()):
+                j += 1
+            # 跳过 "答案" 标题行
+            if j < len(lines) and lines[j].strip() in ['答案', '答案:']:
+                j += 1
+            # 跳过所有答案字母行 (A-D, √×, 多选组合, OCR 变体)
+            while j < len(lines) and re.match(r'^[A-Da-d√×x←→↑↓]+$', lines[j].strip()):
+                j += 1
+            i = j
+            continue
+        
+        # 答案标题行（无前导题号）
+        if line.strip() in ['答案', '答案:']:
+            i += 1
+            while i < len(lines) and re.match(r'^[A-Da-d√×]+$', lines[i].strip()):
+                i += 1
             continue
         
         # 章节检测
@@ -363,13 +440,13 @@ def parse_questions(lines):
             elif '填空' in sec_text: current_type = 'fill'
             else: current_type = 'essay'
             current_section = sec_text
+            in_question_section = True  # 标记已进入题目区
             i += 1
             continue
         
         # 简单题型匹配
         st = re.match(r'(单选|多选|判断|填空|简答|问答|论述|案例)题', line)
         if st:
-            save_current()
             t = st.group(1)
             if t == '单选': current_type = 'single'
             elif t == '多选': current_type = 'multiple'
@@ -377,6 +454,23 @@ def parse_questions(lines):
             elif t == '填空': current_type = 'fill'
             else: current_type = 'essay'
             current_section = line
+            if not current_q or current_q.get('options'):
+                save_current()
+            i += 1
+            continue
+        
+        # 题型标签: [单选题], [多选题], [判断题]
+        tag_match = re.match(r'[(【\[](单选|多选|判断|填空|简答|问答|论述|案例)题[)】\]]', line)
+        if tag_match:
+            t = tag_match.group(1)
+            if t == '单选': current_type = 'single'
+            elif t == '多选': current_type = 'multiple'
+            elif t == '判断': current_type = 'judge'
+            elif t == '填空': current_type = 'fill'
+            else: current_type = 'essay'
+            current_section = line
+            if not current_q or current_q.get('options'):
+                save_current()
             i += 1
             continue
         
@@ -385,9 +479,14 @@ def parse_questions(lines):
             i += 1
             continue
         
-        # 题目检测
+        # 检测到答案表格后标记已进入题目区
+        if line.strip() == '题号' or line.strip() == '题号:':
+            in_question_section = True
+        
+        # 题目检测: 带标点的 "N. 题目内容" 或 "N) 题目内容"
+        # 必须在进入题目区后才检测
         qm = re.match(r'(\d+)[.．)）]\s*(.+)', line)
-        if qm:
+        if qm and in_question_section:
             save_current()
             qnum = int(qm.group(1))
             qcontent = clean_text(qm.group(2))
@@ -398,7 +497,7 @@ def parse_questions(lines):
                 ans = answer_map.get(ans_name_key, '')
             if not ans:
                 ans = answer_map.get(get_chapter_key(0, qnum), '')
-            if current_type == 'judge' and ans in ['√', '×']:
+            if current_type == 'judge' and ans in ['√', '×', 'x']:
                 ans = '正确' if ans == '√' else '错误'
             
             current_q = {
@@ -413,29 +512,149 @@ def parse_questions(lines):
             i += 1
             continue
         
+        # 题目检测: 纯数字开头 (OCR 常见格式)
+        qm2 = re.match(r'^(\d+)\s*$', line.strip())
+        if qm2 and in_question_section:
+            if i + 1 < len(lines):
+                next_line = lines[i + 1]
+                if re.match(r'[(【\[](单选|多选|判断|填空|简答|问答|论述|案例)题[)】\]]', next_line.strip()):
+                    pass
+                else:
+                    save_current()
+                    qnum = int(qm2.group(1))
+                    qcontent = clean_text(next_line)
+                    ans_key = get_chapter_key(current_chapter_num, qnum)
+                    ans = answer_map.get(ans_key, '')
+                    if not ans:
+                        ans_name_key = get_chapter_key(current_chapter, qnum)
+                        ans = answer_map.get(ans_name_key, '')
+                    if not ans:
+                        ans = answer_map.get(get_chapter_key(0, qnum), '')
+                    if current_type == 'judge' and ans in ['√', '×']:
+                        ans = '正确' if ans == '√' else '错误'
+                    
+                    current_q = {
+                        'num': qnum,
+                        'content': qcontent,
+                        'type': current_type,
+                        'options': [],
+                        'answer': ans,
+                        'chapter': current_chapter,
+                        'section': current_section,
+                    }
+                    i += 2
+                    continue
+        
+        # 题目检测: 数字直接跟内容 (OCR 合并格式，如 "55所有组织...")
+        qm3 = re.match(r'^(\d+)([\u4e00-\u9fff].+)', line)
+        if qm3 and in_question_section:
+            save_current()
+            qnum = int(qm3.group(1))
+            qcontent = clean_text(qm3.group(2))
+            ans_key = get_chapter_key(current_chapter_num, qnum)
+            ans = answer_map.get(ans_key, '')
+            if not ans:
+                ans_name_key = get_chapter_key(current_chapter, qnum)
+                ans = answer_map.get(ans_name_key, '')
+            if not ans:
+                ans = answer_map.get(get_chapter_key(0, qnum), '')
+            if current_type == 'judge' and ans in ['√', '×', 'x']:
+                ans = '正确' if ans == '√' else '错误'
+            
+            current_q = {
+                'num': qnum,
+                'content': qcontent,
+                'type': current_type,
+                'options': [],
+                'answer': ans,
+                'chapter': current_chapter,
+                'section': current_section,
+            }
+            i += 1
+            continue
+        
+        # 首题无编号处理：已进入题目区还没有任何题目时
+        if in_question_section and not current_q and len(questions) == 0:
+            trimmed = line.strip()
+            if len(trimmed) > 10 and \
+                not re.match(r'^第[一二三四五六七八九十]章', trimmed) and \
+                not re.match(r'[(【\[](单选|多选|判断|填空|简答|问答|论述|案例)题[)】\]]', trimmed) and \
+                not re.match(r'^[A-D][.．)）]', trimmed) and \
+                not re.match(r'^答案[：:]', trimmed) and \
+                not re.match(r'^题号[：:]', trimmed) and \
+                not re.match(r'^[-\s]*\d+[-\s]*$', trimmed):
+                if not any(p in trimmed for p in SKIP_PATTERNS):
+                    save_current()
+                    ans_key = get_chapter_key(current_chapter_num, 1)
+                    ans = answer_map.get(ans_key, '')
+                    if not ans:
+                        ans = answer_map.get(get_chapter_key(current_chapter, 1), '')
+                    if not ans:
+                        ans = answer_map.get(get_chapter_key(0, 1), '')
+                    if current_type == 'judge' and ans in ['√', '×']:
+                        ans = '正确' if ans == '√' else '错误'
+                    
+                    current_q = {
+                        'num': 1,
+                        'content': clean_text(trimmed),
+                        'type': current_type,
+                        'options': [],
+                        'answer': ans,
+                        'chapter': current_chapter,
+                        'section': current_section,
+                    }
+                    i += 1
+                    continue
+        
         # 选项检测
         if current_q:
-            opts = split_options_from_line(line)
+            # 跳过选项中的干扰文字
+            if line.strip() in ['获取该题详解', '获取该题详解。']:
+                i += 1
+                continue
+            
+            # 清理 OCR 页脚
+            clean_line = line
+            clean_line = re.sub(r'公众号.*', '', clean_line).strip()
+            clean_line = re.sub(r'-\s*\d+/\d+\s*-', '', clean_line).strip()
+            if not clean_line:
+                i += 1
+                continue
+            
+            opts = split_options_from_line(clean_line)
             if opts and len(opts) > 0:
                 for letter, text in opts:
                     if text:
+                        # 清理选项中的 OCR 页脚
+                        text = re.sub(r'公众号.*', '', text).strip()
+                        text = re.sub(r'-\s*\d+/\d+\s*-', '', text).strip()
                         current_q['options'].append(text)
                 i += 1
                 continue
             
             # 续行
             if not re.match(r'^\d+[.．)）]', line) and not re.match(r'^[A-D][.．)）]', line):
-                if current_q['options']:
-                    current_q['options'][-1] += line
-                else:
-                    current_q['content'] += line
+                if not re.match(r'^\d+\s*$', line.strip()):  # 不是纯数字行
+                    if current_q['options']:
+                        current_q['options'][-1] += line
+                    else:
+                        current_q['content'] += line
                 i += 1
                 continue
         
         i += 1
     
     save_current()
-    return questions
+    
+    # 过滤答案解析中的伪题目（简答题但有单选答案的通常是解析内容）
+    filtered = []
+    for q in questions:
+        # 简答题有单个字母答案 (A-D) 的通常是答案解析中的内容
+        if q['type'] == 'essay' and q.get('answer', '') and len(q['answer']) == 1 and q['answer'].isupper():
+            continue
+        filtered.append(q)
+    
+    return filtered
 
 
 # ============ API 路由 ============
@@ -605,4 +824,17 @@ if __name__ == '__main__':
     print("前端使用: 在 PDF 智能导入中选择 '后端 OCR 服务' 模式")
     print("=" * 60)
     print()
+    
+    # Also serve frontend if index.html exists
+    if os.path.exists('index.html'):
+        @app.route('/')
+        def serve_index():
+            return send_file('index.html')
+        
+        @app.route('/<path:path>')
+        def serve_static(path):
+            if os.path.exists(path):
+                return send_file(path)
+            return "Not found", 404
+    
     app.run(host='0.0.0.0', port=5000, debug=False)

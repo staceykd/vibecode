@@ -87,6 +87,16 @@ function deleteItem(storeName, id) {
   }));
 }
 
+function deleteManyItems(storeName, ids) {
+  return openDB().then(db => new Promise((resolve, reject) => {
+    const tx = db.transaction(storeName, 'readwrite');
+    const store = tx.objectStore(storeName);
+    ids.forEach(id => store.delete(id));
+    tx.oncomplete = () => resolve();
+    tx.onerror = () => reject(tx.error);
+  }));
+}
+
 function clearStore(storeName) {
   return getStore(storeName, 'readwrite').then(store => new Promise((resolve, reject) => {
     const request = store.clear();
@@ -157,6 +167,7 @@ window.DB = {
     create: (item) => addItem(STORES.QUESTIONS, { ...item, createdAt: Date.now() }),
     update: (item) => putItem(STORES.QUESTIONS, item),
     delete: (id) => deleteItem(STORES.QUESTIONS, id),
+    deleteMany: (ids) => deleteManyItems(STORES.QUESTIONS, ids),
     byCategory: (catId) => queryByIndex(STORES.QUESTIONS, 'categoryId', catId),
     byType: (type) => queryByIndex(STORES.QUESTIONS, 'type', type),
     count: () => count(STORES.QUESTIONS),

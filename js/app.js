@@ -1873,14 +1873,16 @@ async function handlePasteImport() {
 // ============ PDF 导入 ============
 const CN_NUM_MAP = { '一': 1, '二': 2, '三': 3, '四': 4, '五': 5, '六': 6, '七': 7, '八': 8, '九': 9, '十': 10 };
 
-const PDF_SKIP_PATTERNS = ['免费资料下载', '扫码考试', '微信公众号', '配套官方', '合格评定基础', '分章题库', '说明：本题库', '扫码考试工具', '更多资料', '关注微信'];
+const PDF_SKIP_PATTERNS = ['免费资料下载', '扫码考试', '微信公众号', '配套官方', '合格评定基础', '分章题库', '说明：本题库', '扫码考试工具', '更多资料', '关注微信', '获取该题详解'];
 
 function shouldPdfSkip(line) {
   for (const s of PDF_SKIP_PATTERNS) {
     if (line.includes(s)) return true;
   }
   if (/^[-\s]*\d+[-\s]*$/.test(line)) return true;
-  if (line.trim().length < 2) return true;
+  const stripped = line.trim();
+  if (stripped.length < 1) return true;
+  if (/^[\s\-_|\.*·]+$/.test(stripped)) return true;
   return false;
 }
 
@@ -1953,12 +1955,13 @@ function parsePdfQuestions(lines) {
       continue;
     }
     
-    const m3 = line.match(/^(\d+)[.．)）]\s*答案[：:]\s*([A-Da-d√×]+)/);
+    const m3 = line.match(/^(\d+)[.．)）]\s*答案[：:]\s*([A-Da-d√×x]+)/);
     if (m3) {
       const qnum = parseInt(m3[1]);
       let ans = m3[2].toUpperCase();
-      if (ans === '√') ans = '正确';
-      if (ans === '×') ans = '错误';
+      if (ans === '√' || ans === '×' || ans === 'X') {
+        ans = (ans === '√') ? '正确' : '错误';
+      }
       answerMap[getChapterKey(currentAnswerChapterNum, qnum)] = ans;
       continue;
     }
@@ -1976,7 +1979,7 @@ function parsePdfQuestions(lines) {
         const ansMatch = nextLine.match(/^答案[：:]*\s*(.+)/);
         if (ansMatch) {
           const ansStr = ansMatch[1].trim();
-          const ansList = ansStr.match(/[A-Da-d√×]/g) || [];
+          const ansList = ansStr.match(/[A-Da-d√×x]/g) || [];
           
           // 将题号和答案一一对应
           for (let idx = 0; idx < qNums.length; idx++) {
@@ -1984,8 +1987,8 @@ function parsePdfQuestions(lines) {
               const qnum = parseInt(qNums[idx]);
               let rawAns = ansList[idx];
               let ans;
-              if (rawAns === '√' || rawAns === '×') {
-                ans = rawAns === '√' ? '正确' : '错误';
+              if (rawAns === '√' || rawAns === '×' || rawAns === 'x') {
+                ans = (rawAns === '√') ? '正确' : '错误';
               } else {
                 ans = rawAns.toUpperCase();
               }
@@ -2033,13 +2036,61 @@ function parsePdfQuestions(lines) {
       }
     }
     
+    // 垂直表格形式: "题号" 标题后跟数字行, "答案" 标题后跟答案行
+    // 检测 "题号" 标题独占一行
+    if (line.trim() === '题号' || line.trim() === '题号:') {
+      let j = i + 1;
+      const nums = [];
+      while (j < lines.length) {
+        const numLine = lines[j].trim();
+        if (numLine === '答案' || numLine === '答案:') break;
+        if (/^\d+[.．]?$/.test(numLine)) {
+          nums.push(parseInt(numLine.replace(/[.．]$/, '')));
+          j++;
+        } else if (numLine === '') {
+          j++;
+        } else {
+          break;
+        }
+      }
+      
+      if (j < lines.length && (lines[j].trim() === '答案' || lines[j].trim() === '答案:')) {
+        j++; // 跳过 "答案" 标题
+        let k = 0;
+        while (j < lines.length && k < nums.length) {
+          const ansLine = lines[j].trim();
+          if (ansLine === '题号' || ansLine === '题号:') break;
+          if (/^[A-Da-d√×x]+$/.test(ansLine)) {
+            let rawAns = ansLine;
+            let ans;
+            if (rawAns === '√' || rawAns === '×' || rawAns === 'x') {
+              ans = rawAns === '√' ? '正确' : '错误';
+            } else {
+              ans = rawAns.toUpperCase();
+            }
+            const qnum = nums[k];
+            const key = getChapterKey(currentAnswerChapterNum, qnum);
+            answerMap[key] = ans;
+            k++;
+            j++;
+          } else if (ansLine === '') {
+            j++;
+          } else {
+            break;
+          }
+        }
+        
+        i = j;
+        continue;
+      }
+    }
+    
     // Handle standalone answer lines (after question/options)
     const m4 = line.match(/^答案[：:]\s*([A-Da-d√×]+)/);
     if (m4) {
       let ans = m4[1].toUpperCase();
       if (ans === '√') ans = '正确';
       if (ans === '×') ans = '错误';
-      // Store temporarily - will be associated with the last question in step 2
       answerMap['_last_answer_'] = ans;
       continue;
     }
@@ -2073,9 +2124,39 @@ function parsePdfQuestions(lines) {
     }
   }
   
-  for (let i = 0; i < lines.length; i++) {
+  let inQuestionSection = false;
+    
+    for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
     if (shouldPdfSkip(line)) continue;
+    
+    // 题号/答案表格处理: 消耗整个表格块
+    const trimmedLine = line.trim();
+    if (trimmedLine === '题号' || trimmedLine === '题号:') {
+      let j = i + 1;
+      // 跳过所有纯数字行 (包括带小数点的，如 "41.")
+      while (j < lines.length && /^\d+[.．]?$/.test(lines[j].trim())) {
+        j++;
+      }
+      // 跳过 "答案" 标题行
+      if (j < lines.length && (lines[j].trim() === '答案' || lines[j].trim() === '答案:')) {
+        j++;
+      }
+      // 跳过所有答案字母行
+      while (j < lines.length && /^[A-Da-d√×x←→↑↓]+$/.test(lines[j].trim())) {
+        j++;
+      }
+      i = j;
+      continue;
+    }
+    
+    if (trimmedLine === '答案' || trimmedLine === '答案:') {
+      i++;
+      while (i < lines.length && /^[A-Da-d√×x←→↑↓]+$/.test(lines[i].trim())) {
+        i++;
+      }
+      continue;
+    }
     
     // Chapter detection
     const chMatch = line.match(/^第([一二三四五六七八九十百零]+)章(.+)/);
@@ -2102,12 +2183,12 @@ function parsePdfQuestions(lines) {
       else if (secText.includes('填空')) currentType = 'fill';
       else currentType = 'essay';
       currentSection = secText;
+      inQuestionSection = true;
       continue;
     }
     
     const stMatch = line.match(/^(单选|多选|判断|填空|简答|问答|论述|案例)题/);
     if (stMatch) {
-      saveCurrent();
       const t = stMatch[1];
       if (t === '单选') currentType = 'single';
       else if (t === '多选') currentType = 'multiple';
@@ -2115,22 +2196,48 @@ function parsePdfQuestions(lines) {
       else if (t === '填空') currentType = 'fill';
       else currentType = 'essay';
       currentSection = line;
+      if (!currentQ || currentQ.options.length > 0) {
+        saveCurrent();
+      }
+      continue;
+    }
+    
+    const tagMatch = line.match(/^[(【\[](单选|多选|判断|填空|简答|问答|论述|案例)题[)】\]]/);
+    if (tagMatch) {
+      const t = tagMatch[1];
+      if (t === '单选') currentType = 'single';
+      else if (t === '多选') currentType = 'multiple';
+      else if (t === '判断') currentType = 'judge';
+      else if (t === '填空') currentType = 'fill';
+      else currentType = 'essay';
+      currentSection = line;
+      if (!currentQ || currentQ.options.length > 0) {
+        saveCurrent();
+      }
       continue;
     }
     
     // Skip answer lines
     if (/参考答案|解析[：:].*是参考答案/.test(line)) continue;
     
-    // Question detection
+    // 检测到答案表格后标记已进入题目区
+    if (trimmedLine === '题号' || trimmedLine === '题号:') {
+      inQuestionSection = true;
+    }
+    
+    // Question detection - must be in question section
     const qMatch = line.match(/^(\d+)[.．)）]\s*(.+)/);
-    if (qMatch) {
+    if (qMatch && inQuestionSection) {
       saveCurrent();
       const qnum = parseInt(qMatch[1]);
-      const qcontent = qMatch[2].trim().replace(/\s+/g, ' ');
+      let qcontent = qMatch[2].trim().replace(/\s+/g, ' ');
+      // 清理 OCR 页脚
+      qcontent = qcontent.replace(/公众号.*$/g, '').trim();
+      qcontent = qcontent.replace(/-\s*\d+\/\d+\s*-/g, '').trim();
       let ans = answerMap[getChapterKey(currentChapterNum, qnum)] || '';
       if (!ans) ans = answerMap[getChapterKey(currentChapter, qnum)] || '';
       if (!ans) ans = answerMap[getChapterKey(0, qnum)] || '';
-      if (currentType === 'judge' && (ans === '√' || ans === '×')) {
+      if (currentType === 'judge' && (ans === '√' || ans === '×' || ans === 'x')) {
         ans = ans === '√' ? '正确' : '错误';
       }
       currentQ = {
@@ -2145,10 +2252,111 @@ function parsePdfQuestions(lines) {
       continue;
     }
     
+    // 纯数字题目编号 (OCR 常见格式)
+    const qm2 = line.match(/^(\d+)$/);
+    if (qm2 && inQuestionSection) {
+      const qnum = parseInt(qm2[1]);
+      if (i + 1 < lines.length) {
+        const nextLine = lines[i + 1];
+        if (!/^[(【\[](单选|多选|判断|填空|简答|问答|论述|案例)题[)】\]]/.test(nextLine.trim())) {
+          saveCurrent();
+          let qcontent = nextLine.trim().replace(/\s+/g, ' ');
+          // 清理 OCR 页脚
+          qcontent = qcontent.replace(/公众号.*$/g, '').trim();
+          qcontent = qcontent.replace(/-\s*\d+\/\d+\s*-/g, '').trim();
+          let ans = answerMap[getChapterKey(currentChapterNum, qnum)] || '';
+          if (!ans) ans = answerMap[getChapterKey(currentChapter, qnum)] || '';
+          if (!ans) ans = answerMap[getChapterKey(0, qnum)] || '';
+          if (currentType === 'judge' && (ans === '√' || ans === '×' || ans === 'x')) {
+            ans = (ans === '√') ? '正确' : '错误';
+          }
+          currentQ = {
+            num: qnum,
+            content: qcontent,
+            type: currentType,
+            options: [],
+            answer: ans,
+            chapter: currentChapter,
+            section: currentSection,
+          };
+          i++;
+          continue;
+        }
+      }
+    }
+    
+    // 题目检测: 数字直接跟内容 (OCR 合并格式，如 "55所有组织...")
+    const qm3Match = line.match(/^(\d+)([\u4e00-\u9fff].+)/);
+    if (qm3Match && inQuestionSection) {
+      saveCurrent();
+      const qnum = parseInt(qm3Match[1]);
+      let qcontent = qm3Match[2].trim().replace(/\s+/g, ' ');
+      // 清理 OCR 页脚
+      qcontent = qcontent.replace(/公众号.*$/g, '').trim();
+      qcontent = qcontent.replace(/-\s*\d+\/\d+\s*-/g, '').trim();
+      let ans = answerMap[getChapterKey(currentChapterNum, qnum)] || '';
+      if (!ans) ans = answerMap[getChapterKey(currentChapter, qnum)] || '';
+      if (!ans) ans = answerMap[getChapterKey(0, qnum)] || '';
+      if (currentType === 'judge' && (ans === '√' || ans === '×' || ans === 'x')) {
+        ans = (ans === '√') ? '正确' : '错误';
+      }
+      currentQ = {
+        num: qnum,
+        content: qcontent,
+        type: currentType,
+        options: [],
+        answer: ans,
+        chapter: currentChapter,
+        section: currentSection,
+      };
+      i++;
+      continue;
+    }
+    
+    // 首题无编号：已进入题目区还没有任何题目时
+    if (inQuestionSection && !currentQ && questions.length === 0) {
+      const trimmedLine = line.trim();
+      if (trimmedLine.length > 10 && 
+          !/^第[一二三四五六七八九十]章/.test(trimmedLine) &&
+          !/^[(【\[](单选|多选|判断|填空|简答|问答|论述|案例)题[)】\]]/.test(trimmedLine) &&
+          !/^[A-D][.．)）]/.test(trimmedLine) &&
+          !/^答案[：:]/.test(trimmedLine) &&
+          !/^题号[：:]/.test(trimmedLine) &&
+          !/^[-\s]*\d+[-\s]*$/.test(trimmedLine)) {
+        if (!PDF_SKIP_PATTERNS.some(p => trimmedLine.includes(p))) {
+          let ans = answerMap[getChapterKey(currentChapterNum, 1)] || '';
+          if (!ans) ans = answerMap[getChapterKey(currentChapter, 1)] || '';
+          if (!ans) ans = answerMap[getChapterKey(0, 1)] || '';
+          if (currentType === 'judge' && (ans === '√' || ans === '×' || ans === 'x')) {
+            ans = ans === '√' ? '正确' : '错误';
+          }
+          currentQ = {
+            num: 1,
+            content: trimmedLine,
+            type: currentType,
+            options: [],
+            answer: ans,
+            chapter: currentChapter,
+            section: currentSection,
+          };
+          continue;
+        }
+      }
+    }
+    
     // Option detection
     if (currentQ) {
-      // Check if line contains answer that should be separated
       let lineToProcess = line;
+      
+      // 清理 OCR 页脚
+      lineToProcess = lineToProcess.replace(/公众号.*$/g, '').trim();
+      lineToProcess = lineToProcess.replace(/-\s*\d+\/\d+\s*-/g, '').trim();
+      if (!lineToProcess) {
+        i++;
+        continue;
+      }
+      
+      // Check if line contains answer that should be separated
       const answerMatchInline = line.match(/^(.*?)[答案][：:]\s*([A-Da-d√×]+)\s*$/);
       if (answerMatchInline && answerMatchInline[1].trim()) {
         lineToProcess = answerMatchInline[1].trim();
@@ -2171,6 +2379,9 @@ function parsePdfQuestions(lines) {
               if (ans === '×') ans = '错误';
               answerMap['_last_answer_'] = ans;
             }
+            // 清理选项中的 OCR 页脚
+            opt.text = opt.text.replace(/公众号.*$/g, '').trim();
+            opt.text = opt.text.replace(/-\s*\d+\/\d+\s*-/g, '').trim();
             currentQ.options.push(opt.text);
           }
         }
@@ -2209,7 +2420,16 @@ function parsePdfQuestions(lines) {
   }
   
   saveCurrent();
-  return questions;
+  
+  // 过滤答案解析中的伪题目
+  const filtered = questions.filter(q => {
+    if (q.type === 'essay' && q.answer && q.answer.length === 1 && q.answer === q.answer.toUpperCase()) {
+      return false;
+    }
+    return true;
+  });
+  
+  return filtered;
 }
 
 async function extractPdfTextClientSide(file) {
