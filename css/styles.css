@@ -217,6 +217,75 @@ body {
   flex-wrap: wrap;
 }
 
+.toolbar-spacer {
+  flex: 1;
+}
+
+.selection-info {
+  display: none;
+  padding: 4px 10px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: var(--radius);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* ============ Table Checkbox ============ */
+.col-checkbox {
+  width: 40px;
+  text-align: center;
+}
+
+.table .col-checkbox {
+  width: 40px;
+}
+
+.table td.col-checkbox {
+  text-align: center;
+}
+
+.row-checkbox {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: var(--primary);
+}
+
+.table th:first-child,
+.table td:first-child {
+  padding-left: 12px;
+  width: 40px;
+  text-align: center;
+}
+
+.table tbody tr.selected {
+  background: rgba(102, 126, 234, 0.08);
+}
+
+.table tbody tr.selected:hover {
+  background: rgba(102, 126, 234, 0.12);
+}
+
+/* ============ Page Size Selector ============ */
+.page-size-label {
+  font-size: 13px;
+  color: var(--text-light);
+  white-space: nowrap;
+}
+
+select.page-size-select {
+  width: 70px;
+}
+
+/* ============ Pagination Info ============ */
+.page-info {
+  font-size: 13px;
+  color: var(--text-light);
+  margin-right: 12px;
+  white-space: nowrap;
+}
+
 .search-input {
   flex: 1;
   min-width: 200px;
@@ -841,7 +910,8 @@ body {
 /* ============ Pagination ============ */
 .pagination {
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
+  align-items: center;
   gap: 4px;
   margin-top: 16px;
 }

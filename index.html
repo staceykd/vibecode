@@ -221,6 +221,17 @@
     <section id="page-questions" class="page">
       <div class="toolbar">
         <button class="btn btn-primary" id="addQuestionBtn">+ 新建题目</button>
+        <button class="btn btn-danger" id="batchDeleteBtn" disabled>🗑️ 批量删除</button>
+        <span class="selection-info" id="selectionInfo"></span>
+        <div class="toolbar-spacer"></div>
+        <label class="page-size-label">每页</label>
+        <select id="pageSizeSelect" class="select page-size-select">
+          <option value="10">10</option>
+          <option value="20">20</option>
+          <option value="50">50</option>
+          <option value="100">100</option>
+        </select>
+        <label class="page-size-label">条</label>
         <select id="filterCategory" class="select">
           <option value="">全部分类</option>
         </select>
@@ -239,6 +250,7 @@
           <table class="table" id="questionsTable">
             <thead>
               <tr>
+                <th class="col-checkbox"><input type="checkbox" id="selectAllCheckbox" title="全选当前页"></th>
                 <th>ID</th>
                 <th>题目</th>
                 <th>题型</th>

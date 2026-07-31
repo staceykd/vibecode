@@ -3,11 +3,12 @@ const App = {
   state: {
     currentPage: 'dashboard',
     currentQuestionPage: 1,
-    questionPageSize: 10,
+    questionPageSize: parseInt(localStorage.getItem('questionPageSize')) || 10,
     editingQuestionId: null,
     editingExamId: null,
     quizState: null,
-    timerInterval: null
+    timerInterval: null,
+    selectedQuestionIds: new Set()
   }
 };
 
@@ -162,9 +163,46 @@ function setupEventListeners() {
   $('#saveQuestionBtn').addEventListener('click', saveQuestion);
   $('#qType').addEventListener('change', updateQuestionOptionsArea);
   $('#addOptionBtn').addEventListener('click', addOptionInput);
-  $('#filterCategory').addEventListener('change', () => { App.state.currentQuestionPage = 1; loadQuestions(); });
-  $('#filterType').addEventListener('change', () => { App.state.currentQuestionPage = 1; loadQuestions(); });
-  $('#questionSearch').addEventListener('input', debounce(() => { App.state.currentQuestionPage = 1; loadQuestions(); }, 300));
+  $('#filterCategory').addEventListener('change', () => { App.state.currentQuestionPage = 1; App.state.selectedQuestionIds.clear(); loadQuestions(); });
+  $('#filterType').addEventListener('change', () => { App.state.currentQuestionPage = 1; App.state.selectedQuestionIds.clear(); loadQuestions(); });
+  $('#questionSearch').addEventListener('input', debounce(() => { App.state.currentQuestionPage = 1; App.state.selectedQuestionIds.clear(); loadQuestions(); }, 300));
+  
+  // 每页显示数量
+  const savedPageSize = localStorage.getItem('questionPageSize');
+  if (savedPageSize) {
+    $('#pageSizeSelect').value = savedPageSize;
+  }
+  $('#pageSizeSelect').addEventListener('change', function() {
+    const val = parseInt(this.value);
+    App.state.questionPageSize = val;
+    App.state.currentQuestionPage = 1;
+    App.state.selectedQuestionIds.clear();
+    localStorage.setItem('questionPageSize', val);
+    loadQuestions();
+  });
+  
+  // 批量删除
+  $('#selectAllCheckbox').addEventListener('change', function() {
+    const rowCheckboxes = $$('.row-checkbox');
+    if (this.checked) {
+      rowCheckboxes.forEach(cb => {
+        cb.checked = true;
+        App.state.selectedQuestionIds.add(parseInt(cb.dataset.id));
+        cb.closest('tr').classList.add('selected');
+      });
+    } else {
+      rowCheckboxes.forEach(cb => {
+        cb.checked = false;
+        App.state.selectedQuestionIds.delete(parseInt(cb.dataset.id));
+        cb.closest('tr').classList.remove('selected');
+      });
+    }
+    const count = App.state.selectedQuestionIds.size;
+    $('#selectionInfo').textContent = `已选 ${count} 题`;
+    $('#selectionInfo').style.display = count > 0 ? 'inline' : 'none';
+    $('#batchDeleteBtn').disabled = count === 0;
+  });
+  $('#batchDeleteBtn').addEventListener('click', batchDeleteQuestions);
 
   // 组卷
   $('#createExamBtn').addEventListener('click', () => openExamModal());
@@ -639,13 +677,15 @@ async function loadQuestions() {
 
     const tbody = $('#questionsBody');
     if (result.data.length === 0) {
-      tbody.innerHTML = '<tr><td colspan="6" class="empty">暂无题目</td></tr>';
+      tbody.innerHTML = '<tr><td colspan="7" class="empty">暂无题目</td></tr>';
     } else {
       tbody.innerHTML = result.data.map(q => {
         const catName = categories.find(c => c.id === q.categoryId);
         const diffStars = '⭐'.repeat(q.difficulty || 3);
         const content = escapeHtml(q.content.length > 80 ? q.content.substring(0, 80) + '...' : q.content);
-        return `<tr>
+        const checked = App.state.selectedQuestionIds.has(q.id) ? 'checked' : '';
+        return `<tr class="${App.state.selectedQuestionIds.has(q.id) ? 'selected' : ''}">
+          <td class="col-checkbox"><input type="checkbox" class="row-checkbox" data-id="${q.id}" ${checked}></td>
           <td>${q.id}</td>
           <td>${content}</td>
           <td>${typeNames[q.type] || q.type}</td>
@@ -659,18 +699,64 @@ async function loadQuestions() {
       }).join('');
     }
 
+    // 更新全选复选框状态
+    const selectAll = $('#selectAllCheckbox');
+    const rowCheckboxes = $$('.row-checkbox');
+    const checkedCount = Array.from(rowCheckboxes).filter(cb => cb.checked).length;
+    selectAll.checked = rowCheckboxes.length > 0 && checkedCount === rowCheckboxes.length;
+    selectAll.indeterminate = checkedCount > 0 && checkedCount < rowCheckboxes.length;
+
+    // 更新选中信息和按钮
+    const selectedCount = App.state.selectedQuestionIds.size;
+    const selectionInfo = $('#selectionInfo');
+    const batchBtn = $('#batchDeleteBtn');
+    if (selectedCount > 0) {
+      selectionInfo.textContent = `已选 ${selectedCount} 题`;
+      selectionInfo.style.display = 'inline';
+      batchBtn.disabled = false;
+    } else {
+      selectionInfo.style.display = 'none';
+      batchBtn.disabled = true;
+    }
+
+    // 绑定行复选框事件
+    rowCheckboxes.forEach(cb => {
+      cb.addEventListener('change', function() {
+        const id = parseInt(this.dataset.id);
+        if (this.checked) {
+          App.state.selectedQuestionIds.add(id);
+        } else {
+          App.state.selectedQuestionIds.delete(id);
+        }
+        // 更新行样式
+        this.closest('tr').classList.toggle('selected', this.checked);
+        // 更新全选状态
+        const allChecked = Array.from(rowCheckboxes).every(c => c.checked);
+        const someChecked = Array.from(rowCheckboxes).some(c => c.checked);
+        selectAll.checked = allChecked;
+        selectAll.indeterminate = someChecked && !allChecked;
+        // 更新按钮状态
+        const count = App.state.selectedQuestionIds.size;
+        $('#selectionInfo').textContent = `已选 ${count} 题`;
+        $('#selectionInfo').style.display = count > 0 ? 'inline' : 'none';
+        $('#batchDeleteBtn').disabled = count === 0;
+      });
+    });
+
     // 分页
     const pg = $('#questionsPagination');
+    const total = result.total;
+    const start = (result.page - 1) * App.state.questionPageSize + 1;
+    const end = Math.min(result.page * App.state.questionPageSize, total);
+    let html = `<span class="page-info">共 ${total} 题，显示第 ${start}-${end} 题</span>`;
     if (result.totalPages > 1) {
-      let html = `<button ${result.page <= 1 ? 'disabled' : ''} onclick="changeQuestionPage(${result.page - 1})">上一页</button>`;
+      html += `<button ${result.page <= 1 ? 'disabled' : ''} onclick="changeQuestionPage(${result.page - 1})">上一页</button>`;
       for (let i = 1; i <= result.totalPages; i++) {
         html += `<button class="${i === result.page ? 'active' : ''}" onclick="changeQuestionPage(${i})">${i}</button>`;
       }
       html += `<button ${result.page >= result.totalPages ? 'disabled' : ''} onclick="changeQuestionPage(${result.page + 1})">下一页</button>`;
-      pg.innerHTML = html;
-    } else {
-      pg.innerHTML = '';
     }
+    pg.innerHTML = html;
   } catch (err) {
     console.error(err);
     toast('加载题目失败', 'error');
@@ -686,7 +772,30 @@ window.deleteQuestion = async function(id) {
   if (!confirm('确定要删除这道题目吗？')) return;
   await DB.questions.delete(id);
   toast('题目已删除', 'success');
+  App.state.selectedQuestionIds.delete(id);
   loadQuestions();
+};
+
+window.batchDeleteQuestions = async function() {
+  const ids = Array.from(App.state.selectedQuestionIds);
+  if (ids.length === 0) return;
+  if (!confirm(`确定要删除选中的 ${ids.length} 道题目吗？此操作不可恢复！`)) return;
+  try {
+    await DB.questions.deleteMany(ids);
+    toast(`已成功删除 ${ids.length} 道题目`, 'success');
+    App.state.selectedQuestionIds.clear();
+    
+    // 调整页码：如果当前页删除后没有数据，回退到上一页
+    const remaining = await DB.questions.count();
+    const totalPages = Math.max(1, Math.ceil(remaining / App.state.questionPageSize));
+    if (App.state.currentQuestionPage > totalPages) {
+      App.state.currentQuestionPage = totalPages;
+    }
+    loadQuestions();
+  } catch (err) {
+    console.error(err);
+    toast('批量删除失败', 'error');
+  }
 };
 
 function openQuestionModal(id) {
