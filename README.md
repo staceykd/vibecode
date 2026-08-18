@@ -34,8 +34,6 @@ pdf_server.py      # 可选后端：接收 PDF、OCR、解析为题库 JSON 的 
 pdf_to_json.py     # PDF -> JSON 的辅助脚本（若存在）
 step1_ocr.py       # OCR 相关脚本（辅助工具）
 step2_parse.py     # 将 OCR 原始文本解析为题库 JSON 的脚本（示例）
-1.json             # 示例题库（完整结构）
-题库.json/题库_简化版.json  # 导出/样例题库文件
 ocr_raw.json       # OCR 原始输出示例
 check_answers.py   # 快速检查 OCR 页面答案用例脚本
 ```
